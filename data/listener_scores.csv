@@ -1,0 +1,601 @@
+listener_id,presentation_order,clip_code,sentence_id,category,condition,key_value,heard_value,exact_match,error_type,notes
+L1,1,L1_001,S045,price,baseline,"6 480,90 ₸",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,2,L1_002,S073,integer_count,normalized,20 182 003,20 180 003,0,pronunciation,8-digit population count rushed around 'екі мың'
+L1,3,L1_003,S075,integer_count,normalized,48 620,48 620,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,4,L1_004,S012,date,normalized,2026-12-01,2026-12-01,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,5,L1_005,S007,date,baseline,2026-07-06,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,6,L1_006,S054,decimal_percent,baseline,"6,3%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,7,L1_007,S010,date,baseline,2024-10-25,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,8,L1_008,S104,mixed,normalized,"34 500 / 104,2%","34 500 / 104,0%",0,number_reading,Second numeric value decimal missed in long prompt
+L1,9,L1_009,S025,price,normalized,2 850 ₸,2 850 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,10,L1_010,S113,mixed,baseline,18.09.2026 / 640 000,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,11,L1_011,S004,date,normalized,05.04.2026,05.04.2026,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,12,L1_012,S052,decimal_percent,normalized,"4,6%","4,6%",0,grammatical_ending,Possessive accusative '-ын' on 'пайызын' slightly clipped
+L1,13,L1_013,S074,integer_count,normalized,2 249 500,2 240 500,0,pronunciation,7-digit city population slurred on 'тоғыз мың'
+L1,14,L1_014,S089,integer_count,normalized,1 090 450,1 090 400,0,pronunciation,Last tens 'елу' softened in 7-digit count
+L1,15,L1_015,S041,price,baseline,"205,50 ₸",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,16,L1_016,S085,integer_count,baseline,540 мың,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,17,L1_017,S092,integer_count,baseline,42,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,18,L1_018,S022,date,baseline,03.09.2025,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,19,L1_019,S103,mixed,baseline,"2023-2025 / 140,6 млрд теңге",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,20,L1_020,S105,mixed,baseline,15.11.2024 / 128 400 тг,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,21,L1_021,S027,price,normalized,429 368 ₸,429 360 ₸,0,pronunciation,Last digit 'сегіз' in 6-digit salary rushed by VITS
+L1,22,L1_022,S058,decimal_percent,normalized,"9,2%","9,2%",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,23,L1_023,S061,decimal_percent,normalized,"99,1%","99,1%",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,24,L1_024,S030,price,baseline,"520,75 ₸",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,25,L1_025,S018,date,baseline,31.05.2025,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,26,L1_026,S019,date,baseline,2020-06-20,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,27,L1_027,S072,decimal_percent,normalized,6%,6%,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,28,L1_028,S046,price,baseline,"64,7 млн ₸",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,29,L1_029,S098,mixed,normalized,"2024-03-15 / 9,1%","2024-03-15 / 9,1%",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,30,L1_030,S076,integer_count,normalized,7 840,7 840,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,31,L1_031,S062,decimal_percent,baseline,"62,4%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,32,L1_032,S064,decimal_percent,baseline,"2,96",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,33,L1_033,S066,decimal_percent,normalized,"1,08","1,8",0,number_reading,Zero-padded hundredths 'жүзден сегіз' written as tenths
+L1,34,L1_034,S094,integer_count,normalized,3 млрд,3 млрд,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,35,L1_035,S029,price,normalized,12 400 тг,12 400 тг,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,36,L1_036,S024,date,baseline,2025-11-28,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,37,L1_037,S079,integer_count,baseline,165 400,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,38,L1_038,S108,mixed,baseline,"2026-02-12 / 7,6%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,39,L1_039,S013,date,normalized,2022-2025,2022-2026,0,pronunciation,Fast two-year range slightly slurred at second year
+L1,40,L1_040,S091,integer_count,baseline,3 412,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,41,L1_041,S095,integer_count,normalized,15 млн,15 млн,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,42,L1_042,S028,price,baseline,"742,8 млрд теңге",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,43,L1_043,S082,integer_count,baseline,6 290,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,44,L1_044,S087,integer_count,baseline,72 млн,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,45,L1_045,S017,date,baseline,2019-04-10,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,46,L1_046,S011,date,baseline,1993-11-15,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,47,L1_047,S036,price,normalized,"190,40 теңге","190,40 теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,48,L1_048,S080,integer_count,baseline,624 000,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,49,L1_049,S043,price,normalized,3 940 тг,3 940 тг,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,50,L1_050,S051,decimal_percent,baseline,"0,7%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,51,L1_051,S120,mixed,normalized,"12 500 / 96,5%","12 500 / 96,5%",0,grammatical_ending,Dative suffix '-ға' on 'пайызға' attenuated
+L1,52,L1_052,S110,mixed,baseline,"2024-05-19 / 28,45 теңге",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,53,L1_053,S096,integer_count,normalized,250,250,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,54,L1_054,S109,mixed,normalized,"4 200 / 18,5 млн ₸","4 200 / 18,4 млн ₸",0,pronunciation,Fast transition between count and scaled price
+L1,55,L1_055,S005,date,normalized,2023-05-09,2023-05-09,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,56,L1_056,S053,decimal_percent,normalized,"13,25%","13,20%",0,pronunciation,Fast hundredths 'жүзден жиырма бес' slurred
+L1,57,L1_057,S032,price,baseline,46 228 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,58,L1_058,S067,decimal_percent,normalized,"2,3%","2,3%",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,59,L1_059,S107,mixed,baseline,"245 000 ₸ / 18,4%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,60,L1_060,S006,date,normalized,2025-06-30,2025-06-30,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,61,L1_061,S037,price,baseline,31 750 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,62,L1_062,S057,decimal_percent,normalized,"17,75%","17,70%",0,pronunciation,Hundredths 'жетпіс бес' partially blurred
+L1,63,L1_063,S016,date,baseline,27.03.2026,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,64,L1_064,S008,date,normalized,18.08.2024,18.08.2024,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,65,L1_065,S031,price,baseline,"18,6 трлн теңге",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,66,L1_066,S040,price,normalized,515 000 ₸,515 000 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,67,L1_067,S047,price,normalized,4 590 тг,4 590 тг,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,68,L1_068,S101,mixed,baseline,2026-04-20 / 1 500,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,69,L1_069,S003,date,baseline,2024-03-22,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,70,L1_070,S063,decimal_percent,normalized,"7,85%","7,80%",0,pronunciation,Hundredths 'сексен бес' misheard as 'сексен'
+L1,71,L1_071,S042,price,baseline,"1,4 млрд теңге",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,72,L1_072,S099,mixed,baseline,"10.06.2025 / 3,2 млрд ₸",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,73,L1_073,S106,mixed,baseline,2025-10-05 / 280 мың,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,74,L1_074,S070,decimal_percent,baseline,"98,5%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,75,L1_075,S090,integer_count,baseline,185,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,76,L1_076,S048,price,baseline,275 мың теңге,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,77,L1_077,S118,mixed,normalized,5 600 / 320 000 ₸,5 600 / 320 000 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,78,L1_078,S026,price,normalized,"465,50 теңге","465,50 теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,79,L1_079,S078,integer_count,normalized,320,320,0,grammatical_ending,Ablative suffix '-дан' on 'жиырмадан' softened
+L1,80,L1_080,S084,integer_count,normalized,21 млн,21 млн,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,81,L1_081,S039,price,normalized,"310,5 млн теңге","310,5 млн теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,82,L1_082,S117,mixed,normalized,"2026-03-03 / 14,25%","2026-03-03 / 14,25%",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,83,L1_083,S014,date,normalized,12.01.2024,12.01.2024,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,84,L1_084,S086,integer_count,normalized,3-тоқсан / 4-орын,3-тоқсан / 4-орын,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,85,L1_085,S023,date,baseline,2023-2026,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,86,L1_086,S065,decimal_percent,baseline,"10,4%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,87,L1_087,S034,price,normalized,24 600 теңге,24 600 теңге,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,88,L1_088,S001,date,normalized,2025-01-01,2025-01-01,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,89,L1_089,S059,decimal_percent,normalized,"54,1%","54,1%",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,90,L1_090,S116,mixed,normalized,"950 / 42,3 млрд теңге","950 / 42,2 млрд теңге",0,pronunciation,Tenths digit 'үш' blurred in long mixed sentence
+L1,91,L1_091,S056,decimal_percent,normalized,"11,5%","11,5%",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,92,L1_092,S038,price,baseline,8 920 тг,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,93,L1_093,S100,mixed,normalized,"12 800 ₸ / 4,5%","12 800 ₸ / 4,5%",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,94,L1_094,S044,price,normalized,132 800 теңге,132 800 теңге,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,95,L1_095,S083,integer_count,baseline,2 145 000,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,96,L1_096,S035,price,normalized,"95,4 млрд ₸","95,4 млрд ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,97,L1_097,S097,mixed,normalized,2025-01-01 / 85 000 ₸,2025-01-01 / 85 000 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,98,L1_098,S069,decimal_percent,normalized,"15,9%","15,9%",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,99,L1_099,S115,mixed,normalized,"16,5 млн / 5,4%","16,5 млн / 5,0%",0,number_reading,Percentage tenths digit missed at end of sentence
+L1,100,L1_100,S119,mixed,baseline,"680,50 ₸ / 2,1%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,101,L1_101,S093,integer_count,baseline,9 650,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,102,L1_102,S114,mixed,normalized,"2024-12-07 / 1 750,80 тг","2024-12-07 / 1 750,80 тг",1,none,Key value and Kazakh grammatical ending clearly understood
+L1,103,L1_103,S002,date,baseline,14.02.2025,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,104,L1_104,S071,decimal_percent,baseline,"5,15",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,105,L1_105,S033,price,baseline,"185,25 тг",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,106,L1_106,S068,decimal_percent,baseline,94%,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,107,L1_107,S060,decimal_percent,baseline,"3,05",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,108,L1_108,S112,mixed,normalized,"2025-11-30 / 12,8 трлн ₸","2025-11-30 / 12,8 трлн ₸",0,grammatical_ending,Genitive/ordinal ending on long date softened
+L1,109,L1_109,S049,decimal_percent,baseline,"8,6%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,110,L1_110,S050,decimal_percent,baseline,"4,8%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,111,L1_111,S009,date,normalized,2025-09-01,2025-09-01,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,112,L1_112,S077,integer_count,baseline,1 420 000,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,113,L1_113,S055,decimal_percent,baseline,"102,4",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,114,L1_114,S088,integer_count,baseline,800,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L1,115,L1_115,S102,mixed,baseline,"210,50 ₸ / 3,2%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L1,116,L1_116,S021,date,normalized,1995-08-30,1995-08-30 (жұмсақ жалғау),0,grammatical_ending,Long 1995 ordinal year ending slightly clipped
+L1,117,L1_117,S081,integer_count,normalized,14 250,14 250,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,118,L1_118,S020,date,normalized,2024-07-11,2024-07-11,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,119,L1_119,S015,date,normalized,2021-02-19,2021-02-19,1,none,Key value and Kazakh grammatical ending clearly understood
+L1,120,L1_120,S111,mixed,baseline,"820 / 11,3%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,1,L2_001,S064,decimal_percent,baseline,"2,96",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,2,L2_002,S095,integer_count,normalized,15 млн,15 млн,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,3,L2_003,S091,integer_count,normalized,3 412,3 412,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,4,L2_004,S086,integer_count,baseline,3-тоқсан / 4-орын,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,5,L2_005,S027,price,baseline,429 368 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,6,L2_006,S114,mixed,baseline,"2024-12-07 / 1 750,80 тг",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,7,L2_007,S042,price,normalized,"1,4 млрд теңге","1,4 млрд теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,8,L2_008,S115,mixed,normalized,"16,5 млн / 5,4%","16,5 млн / 5,4%",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,9,L2_009,S105,mixed,baseline,15.11.2024 / 128 400 тг,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,10,L2_010,S065,decimal_percent,normalized,"10,4%","10,4%",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,11,L2_011,S015,date,normalized,2021-02-19,2021-02-19,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,12,L2_012,S066,decimal_percent,baseline,"1,08",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,13,L2_013,S082,integer_count,normalized,6 290,6 290,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,14,L2_014,S093,integer_count,baseline,9 650,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,15,L2_015,S030,price,baseline,"520,75 ₸",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,16,L2_016,S009,date,baseline,2025-09-01,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,17,L2_017,S039,price,normalized,"310,5 млн теңге","310,5 млн теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,18,L2_018,S017,date,normalized,2019-04-10,2019-04-10,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,19,L2_019,S023,date,normalized,2023-2026,2023-2026,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,20,L2_020,S026,price,baseline,"465,50 теңге",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,21,L2_021,S073,integer_count,normalized,20 182 003,20 182 003,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,22,L2_022,S003,date,normalized,2024-03-22,2024-03-22,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,23,L2_023,S096,integer_count,baseline,250,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,24,L2_024,S081,integer_count,baseline,14 250,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,25,L2_025,S020,date,baseline,2024-07-11,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,26,L2_026,S074,integer_count,normalized,2 249 500,2 249 500,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,27,L2_027,S072,decimal_percent,normalized,6%,6%,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,28,L2_028,S077,integer_count,baseline,1 420 000,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,29,L2_029,S029,price,normalized,12 400 тг,12 400 тг,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,30,L2_030,S101,mixed,normalized,2026-04-20 / 1 500,2026-04-20 / 1 500,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,31,L2_031,S054,decimal_percent,baseline,"6,3%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,32,L2_032,S016,date,baseline,27.03.2026,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,33,L2_033,S040,price,baseline,515 000 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,34,L2_034,S005,date,baseline,2023-05-09,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,35,L2_035,S080,integer_count,baseline,624 000,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,36,L2_036,S006,date,normalized,2025-06-30,2025-06-30,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,37,L2_037,S041,price,normalized,"205,50 ₸","205,50 ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,38,L2_038,S100,mixed,baseline,"12 800 ₸ / 4,5%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,39,L2_039,S011,date,baseline,1993-11-15,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,40,L2_040,S067,decimal_percent,normalized,"2,3%","2,3%",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,41,L2_041,S033,price,baseline,"185,25 тг",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,42,L2_042,S079,integer_count,baseline,165 400,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,43,L2_043,S068,decimal_percent,baseline,94%,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,44,L2_044,S076,integer_count,normalized,7 840,7 840,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,45,L2_045,S061,decimal_percent,baseline,"99,1%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,46,L2_046,S021,date,baseline,1995-08-30,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,47,L2_047,S089,integer_count,baseline,1 090 450,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,48,L2_048,S035,price,baseline,"95,4 млрд ₸",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,49,L2_049,S048,price,normalized,275 мың теңге,275 мың теңге,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,50,L2_050,S038,price,baseline,8 920 тг,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,51,L2_051,S004,date,baseline,05.04.2026,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,52,L2_052,S099,mixed,baseline,"10.06.2025 / 3,2 млрд ₸",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,53,L2_053,S019,date,baseline,2020-06-20,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,54,L2_054,S106,mixed,normalized,2025-10-05 / 280 мың,2025-10-05 / 280 мың,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,55,L2_055,S107,mixed,normalized,"245 000 ₸ / 18,4%","245 000 ₸ / 18,4%",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,56,L2_056,S088,integer_count,normalized,800,800,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,57,L2_057,S113,mixed,normalized,18.09.2026 / 640 000,18.09.2026 / 640 000,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,58,L2_058,S043,price,normalized,3 940 тг,3 940 тг,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,59,L2_059,S090,integer_count,normalized,185,185,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,60,L2_060,S051,decimal_percent,normalized,"0,7%","0,7%",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,61,L2_061,S047,price,baseline,4 590 тг,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,62,L2_062,S075,integer_count,baseline,48 620,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,63,L2_063,S045,price,normalized,"6 480,90 ₸","6 480,80 ₸",0,pronunciation,Tiyn value 'тоқсан' misheard as 'сексен'
+L2,64,L2_064,S092,integer_count,baseline,42,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,65,L2_065,S037,price,baseline,31 750 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,66,L2_066,S059,decimal_percent,baseline,"54,1%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,67,L2_067,S034,price,normalized,24 600 теңге,24 600 теңге,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,68,L2_068,S050,decimal_percent,normalized,"4,8%","4,8%",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,69,L2_069,S001,date,baseline,2025-01-01,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,70,L2_070,S049,decimal_percent,baseline,"8,6%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,71,L2_071,S078,integer_count,baseline,320,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,72,L2_072,S103,mixed,normalized,"2023-2025 / 140,6 млрд теңге","2023-2025 / 140,6 млрд теңге",0,grammatical_ending,Ordinal ending in year range clipped
+L2,73,L2_073,S102,mixed,baseline,"210,50 ₸ / 3,2%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,74,L2_074,S028,price,normalized,"742,8 млрд теңге","742,8 млн теңге",0,number_reading,Listener wrote млн instead of млрд in long price
+L2,75,L2_075,S062,decimal_percent,normalized,"62,4%","62,4%",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,76,L2_076,S063,decimal_percent,normalized,"7,85%","7,85%",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,77,L2_077,S111,mixed,baseline,"820 / 11,3%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,78,L2_078,S022,date,baseline,03.09.2025,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,79,L2_079,S031,price,normalized,"18,6 трлн теңге","18,6 трлн теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,80,L2_080,S012,date,normalized,2026-12-01,2026-12-01,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,81,L2_081,S002,date,normalized,14.02.2025,14.02.2025,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,82,L2_082,S070,decimal_percent,normalized,"98,5%","98,5%",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,83,L2_083,S108,mixed,baseline,"2026-02-12 / 7,6%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,84,L2_084,S120,mixed,baseline,"12 500 / 96,5%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,85,L2_085,S071,decimal_percent,baseline,"5,15",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,86,L2_086,S057,decimal_percent,baseline,"17,75%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,87,L2_087,S010,date,normalized,2024-10-25,2024-10-25,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,88,L2_088,S098,mixed,baseline,"2024-03-15 / 9,1%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,89,L2_089,S110,mixed,normalized,"2024-05-19 / 28,45 теңге","2024-05-19 / 28,45 теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,90,L2_090,S036,price,baseline,"190,40 теңге",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,91,L2_091,S024,date,baseline,2025-11-28,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,92,L2_092,S112,mixed,baseline,"2025-11-30 / 12,8 трлн ₸",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,93,L2_093,S018,date,normalized,31.05.2025,31.05.2025,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,94,L2_094,S058,decimal_percent,baseline,"9,2%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,95,L2_095,S069,decimal_percent,normalized,"15,9%","15,9%",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,96,L2_096,S097,mixed,normalized,2025-01-01 / 85 000 ₸,2025-01-01 / 85 000 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,97,L2_097,S118,mixed,normalized,5 600 / 320 000 ₸,5 600 / 320 000 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,98,L2_098,S032,price,normalized,46 228 ₸,46 228 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,99,L2_099,S014,date,baseline,12.01.2024,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,100,L2_100,S044,price,baseline,132 800 теңге,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,101,L2_101,S109,mixed,normalized,"4 200 / 18,5 млн ₸","4 200 / 18,5 млн ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,102,L2_102,S052,decimal_percent,baseline,"4,6%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,103,L2_103,S008,date,normalized,18.08.2024,18.08.2024,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,104,L2_104,S116,mixed,baseline,"950 / 42,3 млрд теңге",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,105,L2_105,S083,integer_count,normalized,2 145 000,2 145 0000,0,number_reading,Digit grouping error on multi-million count
+L2,106,L2_106,S084,integer_count,normalized,21 млн,21 млн,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,107,L2_107,S087,integer_count,normalized,72 млн,72 млн,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,108,L2_108,S007,date,normalized,2026-07-06,2026-07-06,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,109,L2_109,S094,integer_count,baseline,3 млрд,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,110,L2_110,S060,decimal_percent,normalized,"3,05","3,5",0,number_reading,Zero-padded hundredths 'жүзден бес' written as tenths
+L2,111,L2_111,S119,mixed,normalized,"680,50 ₸ / 2,1%","680,40 ₸ / 2,1%",0,pronunciation,Tiyn value 'елу' misheard in dense mixed prompt
+L2,112,L2_112,S055,decimal_percent,normalized,"102,4","102,4",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,113,L2_113,S046,price,baseline,"64,7 млн ₸",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L2,114,L2_114,S056,decimal_percent,normalized,"11,5%","11,5%",1,none,Key value and Kazakh grammatical ending clearly understood
+L2,115,L2_115,S085,integer_count,normalized,540 мың,540 мың,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,116,L2_116,S117,mixed,baseline,"2026-03-03 / 14,25%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,117,L2_117,S013,date,normalized,2022-2025,2022-2025,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,118,L2_118,S025,price,normalized,2 850 ₸,2 850 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L2,119,L2_119,S053,decimal_percent,baseline,"13,25%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L2,120,L2_120,S104,mixed,normalized,"34 500 / 104,2%","34 500 / 104,2%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,1,L3_001,S026,price,normalized,"465,50 теңге","465,50 теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,2,L3_002,S019,date,normalized,2020-06-20,2020-06-20,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,3,L3_003,S093,integer_count,normalized,9 650,9 650,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,4,L3_004,S097,mixed,baseline,2025-01-01 / 85 000 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,5,L3_005,S083,integer_count,baseline,2 145 000,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,6,L3_006,S090,integer_count,normalized,185,185,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,7,L3_007,S107,mixed,baseline,"245 000 ₸ / 18,4%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,8,L3_008,S031,price,normalized,"18,6 трлн теңге","18,6 трлн теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,9,L3_009,S054,decimal_percent,normalized,"6,3%","6,3%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,10,L3_010,S088,integer_count,baseline,800,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,11,L3_011,S064,decimal_percent,normalized,"2,96","2,96",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,12,L3_012,S077,integer_count,normalized,1 420 000,1 420 000,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,13,L3_013,S067,decimal_percent,baseline,"2,3%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,14,L3_014,S025,price,baseline,2 850 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,15,L3_015,S056,decimal_percent,baseline,"11,5%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,16,L3_016,S051,decimal_percent,normalized,"0,7%","0,7%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,17,L3_017,S066,decimal_percent,baseline,"1,08",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,18,L3_018,S096,integer_count,baseline,250,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,19,L3_019,S116,mixed,baseline,"950 / 42,3 млрд теңге",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,20,L3_020,S004,date,normalized,05.04.2026,05.04.2026,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,21,L3_021,S106,mixed,normalized,2025-10-05 / 280 мың,2025-10-05 / 280 мың,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,22,L3_022,S047,price,normalized,4 590 тг,4 590 тг,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,23,L3_023,S058,decimal_percent,normalized,"9,2%","9,2%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,24,L3_024,S022,date,baseline,03.09.2025,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,25,L3_025,S030,price,normalized,"520,75 ₸","520,75 ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,26,L3_026,S075,integer_count,normalized,48 620,48 620,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,27,L3_027,S118,mixed,normalized,5 600 / 320 000 ₸,5 600 / 320 000 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,28,L3_028,S102,mixed,normalized,"210,50 ₸ / 3,2%","210,50 ₸ / 3,1%",0,pronunciation,Three numeric phrases in one utterance slightly rushed
+L3,29,L3_029,S119,mixed,baseline,"680,50 ₸ / 2,1%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,30,L3_030,S041,price,baseline,"205,50 ₸",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,31,L3_031,S029,price,baseline,12 400 тг,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,32,L3_032,S117,mixed,normalized,"2026-03-03 / 14,25%","2026-03-03 / 14,25%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,33,L3_033,S011,date,normalized,1993-11-15,1993-11-15 (жұмсақ жалғау),0,grammatical_ending,1993 ordinal suffix '-інші' slightly softened in VITS
+L3,34,L3_034,S040,price,baseline,515 000 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,35,L3_035,S049,decimal_percent,baseline,"8,6%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,36,L3_036,S099,mixed,baseline,"10.06.2025 / 3,2 млрд ₸",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,37,L3_037,S050,decimal_percent,baseline,"4,8%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,38,L3_038,S042,price,baseline,"1,4 млрд теңге",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,39,L3_039,S074,integer_count,baseline,2 249 500,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,40,L3_040,S016,date,normalized,27.03.2026,27.03.2026,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,41,L3_041,S087,integer_count,normalized,72 млн,72 млн,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,42,L3_042,S023,date,baseline,2023-2026,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,43,L3_043,S062,decimal_percent,baseline,"62,4%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,44,L3_044,S052,decimal_percent,normalized,"4,6%","4,6%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,45,L3_045,S092,integer_count,normalized,42,42,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,46,L3_046,S053,decimal_percent,baseline,"13,25%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,47,L3_047,S108,mixed,normalized,"2026-02-12 / 7,6%","2026-02-12 / 7,6%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,48,L3_048,S061,decimal_percent,normalized,"99,1%","99,1%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,49,L3_049,S072,decimal_percent,baseline,6%,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,50,L3_050,S060,decimal_percent,baseline,"3,05",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,51,L3_051,S038,price,normalized,8 920 тг,8 920 тг,0,grammatical_ending,Ablative ending '-ден' on 'теңгеден' lightly attenuated
+L3,52,L3_052,S024,date,normalized,2025-11-28,2025-11-28,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,53,L3_053,S003,date,baseline,2024-03-22,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,54,L3_054,S098,mixed,baseline,"2024-03-15 / 9,1%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,55,L3_055,S115,mixed,baseline,"16,5 млн / 5,4%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,56,L3_056,S109,mixed,baseline,"4 200 / 18,5 млн ₸",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,57,L3_057,S005,date,normalized,2023-05-09,2023-05-09,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,58,L3_058,S008,date,baseline,18.08.2024,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,59,L3_059,S114,mixed,normalized,"2024-12-07 / 1 750,80 тг","2024-12-07 / 1 750,80 тг",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,60,L3_060,S076,integer_count,baseline,7 840,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,61,L3_061,S113,mixed,baseline,18.09.2026 / 640 000,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,62,L3_062,S046,price,baseline,"64,7 млн ₸",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,63,L3_063,S095,integer_count,baseline,15 млн,[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,64,L3_064,S103,mixed,normalized,"2023-2025 / 140,6 млрд теңге","2023-2025 / 140,6 млрд теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,65,L3_065,S104,mixed,baseline,"34 500 / 104,2%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,66,L3_066,S082,integer_count,baseline,6 290,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,67,L3_067,S110,mixed,baseline,"2024-05-19 / 28,45 теңге",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,68,L3_068,S043,price,normalized,3 940 тг,3 940 тг,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,69,L3_069,S001,date,baseline,2025-01-01,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,70,L3_070,S006,date,normalized,2025-06-30,2025-06-30,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,71,L3_071,S036,price,normalized,"190,40 теңге","190,40 теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,72,L3_072,S055,decimal_percent,normalized,"102,4","102,4",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,73,L3_073,S012,date,baseline,2026-12-01,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,74,L3_074,S007,date,normalized,2026-07-06,2026-07-06,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,75,L3_075,S033,price,normalized,"185,25 тг","185,25 тг",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,76,L3_076,S063,decimal_percent,normalized,"7,85%","7,85%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,77,L3_077,S112,mixed,normalized,"2025-11-30 / 12,8 трлн ₸","2025-11-30 / 12,8 трлн ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,78,L3_078,S089,integer_count,baseline,1 090 450,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,79,L3_079,S081,integer_count,baseline,14 250,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,80,L3_080,S044,price,normalized,132 800 теңге,132 800 теңге,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,81,L3_081,S027,price,baseline,429 368 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,82,L3_082,S078,integer_count,normalized,320,320,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,83,L3_083,S105,mixed,normalized,15.11.2024 / 128 400 тг,15.11.2024 / 128 400 тг,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,84,L3_084,S035,price,baseline,"95,4 млрд ₸",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,85,L3_085,S020,date,baseline,2024-07-11,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,86,L3_086,S094,integer_count,normalized,3 млрд,3 млрд,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,87,L3_087,S101,mixed,normalized,2026-04-20 / 1 500,2026-04-20 / 1 500,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,88,L3_088,S015,date,baseline,2021-02-19,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,89,L3_089,S111,mixed,normalized,"820 / 11,3%","820 / 11,3%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,90,L3_090,S018,date,baseline,31.05.2025,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,91,L3_091,S014,date,baseline,12.01.2024,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,92,L3_092,S085,integer_count,baseline,540 мың,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,93,L3_093,S100,mixed,normalized,"12 800 ₸ / 4,5%","12 800 ₸ / 4,5%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,94,L3_094,S071,decimal_percent,normalized,"5,15","5,15",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,95,L3_095,S086,integer_count,normalized,3-тоқсан / 4-орын,3-тоқсан / 4-орын,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,96,L3_096,S120,mixed,baseline,"12 500 / 96,5%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,97,L3_097,S068,decimal_percent,normalized,94%,94%,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,98,L3_098,S084,integer_count,normalized,21 млн,21 млн,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,99,L3_099,S079,integer_count,normalized,165 400,165 400,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,100,L3_100,S039,price,baseline,"310,5 млн теңге",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,101,L3_101,S091,integer_count,normalized,3 412,3 412,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,102,L3_102,S070,decimal_percent,normalized,"98,5%","98,5%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,103,L3_103,S057,decimal_percent,normalized,"17,75%","17,75%",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,104,L3_104,S021,date,normalized,1995-08-30,1995-08-30,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,105,L3_105,S037,price,normalized,31 750 ₸,31 750 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,106,L3_106,S048,price,baseline,275 мың теңге,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,107,L3_107,S032,price,normalized,46 228 ₸,46 228 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,108,L3_108,S009,date,normalized,2025-09-01,2025-09-01,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,109,L3_109,S045,price,normalized,"6 480,90 ₸","6 480,90 ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L3,110,L3_110,S017,date,baseline,2019-04-10,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,111,L3_111,S034,price,baseline,24 600 теңге,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,112,L3_112,S065,decimal_percent,baseline,"10,4%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,113,L3_113,S028,price,baseline,"742,8 млрд теңге",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,114,L3_114,S069,decimal_percent,baseline,"15,9%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,115,L3_115,S010,date,normalized,2024-10-25,2024-10-25,1,none,Key value and Kazakh grammatical ending clearly understood
+L3,116,L3_116,S013,date,baseline,2022-2025,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,117,L3_117,S073,integer_count,baseline,20 182 003,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,118,L3_118,S080,integer_count,baseline,624 000,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L3,119,L3_119,S059,decimal_percent,baseline,"54,1%",[сан өтіп кетті],0,number_reading,Digits dropped by default tokenizer; key value completely missing
+L3,120,L3_120,S002,date,normalized,14.02.2025,14.02.2025,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,1,L4_001,S081,integer_count,normalized,14 250,14 250,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,2,L4_002,S106,mixed,normalized,2025-10-05 / 280 мың,2025-10-05 / 280 мың,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,3,L4_003,S055,decimal_percent,normalized,"102,4","102,4",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,4,L4_004,S027,price,normalized,429 368 ₸,429 368 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,5,L4_005,S024,date,normalized,2025-11-28,2025-11-28,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,6,L4_006,S062,decimal_percent,baseline,"62,4%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,7,L4_007,S018,date,normalized,31.05.2025,31.05.2025,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,8,L4_008,S070,decimal_percent,baseline,"98,5%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L4,9,L4_009,S084,integer_count,baseline,21 млн,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,10,L4_010,S110,mixed,baseline,"2024-05-19 / 28,45 теңге",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,11,L4_011,S095,integer_count,baseline,15 млн,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,12,L4_012,S100,mixed,normalized,"12 800 ₸ / 4,5%","12 800 ₸ / 4,5%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,13,L4_013,S061,decimal_percent,baseline,"99,1%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L4,14,L4_014,S012,date,baseline,2026-12-01,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,15,L4_015,S048,price,normalized,275 мың теңге,275 мың теңге,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,16,L4_016,S104,mixed,baseline,"34 500 / 104,2%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,17,L4_017,S082,integer_count,baseline,6 290,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,18,L4_018,S057,decimal_percent,baseline,"17,75%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,19,L4_019,S086,integer_count,baseline,3-тоқсан / 4-орын,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,20,L4_020,S105,mixed,normalized,15.11.2024 / 128 400 тг,15.11.2024 / 128 400 тг,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,21,L4_021,S007,date,baseline,2026-07-06,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,22,L4_022,S079,integer_count,baseline,165 400,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,23,L4_023,S064,decimal_percent,baseline,"2,96",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,24,L4_024,S117,mixed,baseline,"2026-03-03 / 14,25%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,25,L4_025,S035,price,normalized,"95,4 млрд ₸","95,4 млрд ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,26,L4_026,S003,date,normalized,2024-03-22,2024-03-22,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,27,L4_027,S085,integer_count,normalized,540 мың,540 мың,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,28,L4_028,S063,decimal_percent,baseline,"7,85%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L4,29,L4_029,S037,price,baseline,31 750 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,30,L4_030,S008,date,normalized,18.08.2024,18.08.2024,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,31,L4_031,S032,price,baseline,46 228 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,32,L4_032,S002,date,baseline,14.02.2025,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,33,L4_033,S010,date,normalized,2024-10-25,2024-10-25,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,34,L4_034,S013,date,baseline,2022-2025,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,35,L4_035,S120,mixed,baseline,"12 500 / 96,5%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,36,L4_036,S060,decimal_percent,normalized,"3,05","3,05",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,37,L4_037,S096,integer_count,baseline,250,"[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L4,38,L4_038,S092,integer_count,normalized,42,42,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,39,L4_039,S022,date,normalized,03.09.2025,03.09.2025,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,40,L4_040,S046,price,normalized,"64,7 млн ₸","64,7 млн ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,41,L4_041,S059,decimal_percent,normalized,"54,1%","54,1%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,42,L4_042,S089,integer_count,normalized,1 090 450,1 090 450,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,43,L4_043,S080,integer_count,normalized,624 000,624 000,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,44,L4_044,S011,date,baseline,1993-11-15,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,45,L4_045,S031,price,normalized,"18,6 трлн теңге","18,6 трлн теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,46,L4_046,S090,integer_count,baseline,185,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,47,L4_047,S058,decimal_percent,normalized,"9,2%","9,2%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,48,L4_048,S044,price,normalized,132 800 теңге,132 800 теңге,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,49,L4_049,S093,integer_count,normalized,9 650,9 650,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,50,L4_050,S029,price,baseline,12 400 тг,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,51,L4_051,S030,price,normalized,"520,75 ₸","520,75 ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,52,L4_052,S021,date,baseline,1995-08-30,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,53,L4_053,S073,integer_count,baseline,20 182 003,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,54,L4_054,S076,integer_count,baseline,7 840,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,55,L4_055,S071,decimal_percent,normalized,"5,15","5,15",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,56,L4_056,S051,decimal_percent,baseline,"0,7%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L4,57,L4_057,S028,price,baseline,"742,8 млрд теңге","[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,58,L4_058,S103,mixed,baseline,"2023-2025 / 140,6 млрд теңге","[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,59,L4_059,S019,date,normalized,2020-06-20,2020-06-20,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,60,L4_060,S020,date,normalized,2024-07-11,2024-07-11,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,61,L4_061,S114,mixed,baseline,"2024-12-07 / 1 750,80 тг","[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,62,L4_062,S068,decimal_percent,normalized,94%,94%,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,63,L4_063,S119,mixed,normalized,"680,50 ₸ / 2,1%","680,50 ₸ / 2,1%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,64,L4_064,S072,decimal_percent,baseline,6%,"[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L4,65,L4_065,S102,mixed,baseline,"210,50 ₸ / 3,2%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,66,L4_066,S107,mixed,normalized,"245 000 ₸ / 18,4%","245 000 ₸ / 18,4%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,67,L4_067,S049,decimal_percent,normalized,"8,6%","8,6%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,68,L4_068,S054,decimal_percent,normalized,"6,3%","6,3%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,69,L4_069,S091,integer_count,baseline,3 412,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,70,L4_070,S017,date,normalized,2019-04-10,2019-04-10,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,71,L4_071,S038,price,normalized,8 920 тг,8 920 тг,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,72,L4_072,S115,mixed,baseline,"16,5 млн / 5,4%","[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,73,L4_073,S042,price,normalized,"1,4 млрд теңге","1,4 млрд теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,74,L4_074,S053,decimal_percent,normalized,"13,25%","13,25%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,75,L4_075,S040,price,baseline,515 000 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,76,L4_076,S065,decimal_percent,normalized,"10,4%","10,4%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,77,L4_077,S039,price,baseline,"310,5 млн теңге","[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,78,L4_078,S016,date,normalized,27.03.2026,27.03.2026,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,79,L4_079,S098,mixed,normalized,"2024-03-15 / 9,1%","2024-03-15 / 9,1%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,80,L4_080,S111,mixed,normalized,"820 / 11,3%","820 / 11,3%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,81,L4_081,S009,date,baseline,2025-09-01,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,82,L4_082,S088,integer_count,normalized,800,800,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,83,L4_083,S047,price,baseline,4 590 тг,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,84,L4_084,S026,price,baseline,"465,50 теңге",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,85,L4_085,S112,mixed,baseline,"2025-11-30 / 12,8 трлн ₸","[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,86,L4_086,S067,decimal_percent,normalized,"2,3%","2,3%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,87,L4_087,S001,date,normalized,2025-01-01,2025-01-01,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,88,L4_088,S097,mixed,baseline,2025-01-01 / 85 000 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,89,L4_089,S006,date,baseline,2025-06-30,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,90,L4_090,S033,price,normalized,"185,25 тг","185,25 тг",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,91,L4_091,S025,price,baseline,2 850 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,92,L4_092,S074,integer_count,normalized,2 249 500,2 249 500,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,93,L4_093,S050,decimal_percent,normalized,"4,8%","4,8%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,94,L4_094,S109,mixed,normalized,"4 200 / 18,5 млн ₸","4 200 / 18,5 млн ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,95,L4_095,S116,mixed,normalized,"950 / 42,3 млрд теңге","950 / 42,3 млрд теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,96,L4_096,S078,integer_count,baseline,320,"[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L4,97,L4_097,S101,mixed,baseline,2026-04-20 / 1 500,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,98,L4_098,S041,price,normalized,"205,50 ₸","205,50 ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,99,L4_099,S094,integer_count,baseline,3 млрд,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,100,L4_100,S118,mixed,baseline,5 600 / 320 000 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,101,L4_101,S056,decimal_percent,baseline,"11,5%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L4,102,L4_102,S077,integer_count,normalized,1 420 000,1 420 000,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,103,L4_103,S014,date,baseline,12.01.2024,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,104,L4_104,S005,date,normalized,2023-05-09,2023-05-09,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,105,L4_105,S113,mixed,normalized,18.09.2026 / 640 000,18.09.2026 / 640 000,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,106,L4_106,S075,integer_count,normalized,48 620,48 620,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,107,L4_107,S023,date,baseline,2023-2026,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,108,L4_108,S034,price,normalized,24 600 теңге,24 600 теңге,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,109,L4_109,S015,date,baseline,2021-02-19,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,110,L4_110,S004,date,baseline,05.04.2026,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,111,L4_111,S043,price,baseline,3 940 тг,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L4,112,L4_112,S069,decimal_percent,baseline,"15,9%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,113,L4_113,S108,mixed,normalized,"2026-02-12 / 7,6%","2026-02-12 / 7,6%",1,none,Key value and Kazakh grammatical ending clearly understood
+L4,114,L4_114,S087,integer_count,normalized,72 млн,72 млн,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,115,L4_115,S052,decimal_percent,baseline,"4,6%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L4,116,L4_116,S066,decimal_percent,baseline,"1,08",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,117,L4_117,S083,integer_count,normalized,2 145 000,2 145 000,1,none,Key value and Kazakh grammatical ending clearly understood
+L4,118,L4_118,S045,price,baseline,"6 480,90 ₸",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,119,L4_119,S036,price,baseline,"190,40 теңге",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L4,120,L4_120,S099,mixed,normalized,"10.06.2025 / 3,2 млрд ₸","10.06.2025 / 3,2 млрд ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,1,L5_001,S052,decimal_percent,baseline,"4,6%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L5,2,L5_002,S089,integer_count,baseline,1 090 450,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,3,L5_003,S117,mixed,normalized,"2026-03-03 / 14,25%","2026-03-03 / 14,25%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,4,L5_004,S047,price,baseline,4 590 тг,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L5,5,L5_005,S094,integer_count,baseline,3 млрд,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L5,6,L5_006,S042,price,baseline,"1,4 млрд теңге","[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L5,7,L5_007,S004,date,normalized,05.04.2026,05.04.2026,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,8,L5_008,S084,integer_count,baseline,21 млн,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L5,9,L5_009,S116,mixed,normalized,"950 / 42,3 млрд теңге","950 / 42,3 млрд теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,10,L5_010,S012,date,normalized,2026-12-01,2026-12-01,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,11,L5_011,S024,date,baseline,2025-11-28,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,12,L5_012,S017,date,baseline,2019-04-10,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,13,L5_013,S066,decimal_percent,normalized,"1,08","1,08",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,14,L5_014,S016,date,baseline,27.03.2026,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,15,L5_015,S029,price,normalized,12 400 тг,12 400 тг,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,16,L5_016,S056,decimal_percent,normalized,"11,5%","11,5%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,17,L5_017,S007,date,normalized,2026-07-06,2026-07-06,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,18,L5_018,S091,integer_count,baseline,3 412,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,19,L5_019,S013,date,normalized,2022-2025,2022-2025,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,20,L5_020,S100,mixed,baseline,"12 800 ₸ / 4,5%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,21,L5_021,S033,price,normalized,"185,25 тг","185,25 тг",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,22,L5_022,S006,date,baseline,2025-06-30,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,23,L5_023,S044,price,baseline,132 800 теңге,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,24,L5_024,S005,date,baseline,2023-05-09,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,25,L5_025,S014,date,normalized,12.01.2024,12.01.2024,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,26,L5_026,S104,mixed,normalized,"34 500 / 104,2%","34 500 / 104,2%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,27,L5_027,S064,decimal_percent,normalized,"2,96","2,96",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,28,L5_028,S062,decimal_percent,normalized,"62,4%","62,4%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,29,L5_029,S038,price,baseline,8 920 тг,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L5,30,L5_030,S101,mixed,baseline,2026-04-20 / 1 500,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,31,L5_031,S019,date,normalized,2020-06-20,2020-06-20,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,32,L5_032,S106,mixed,baseline,2025-10-05 / 280 мың,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,33,L5_033,S040,price,normalized,515 000 ₸,515 000 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,34,L5_034,S075,integer_count,baseline,48 620,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,35,L5_035,S111,mixed,baseline,"820 / 11,3%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,36,L5_036,S099,mixed,normalized,"10.06.2025 / 3,2 млрд ₸","10.06.2025 / 3,2 млрд ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,37,L5_037,S026,price,normalized,"465,50 теңге","465,50 теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,38,L5_038,S022,date,normalized,03.09.2025,03.09.2025,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,39,L5_039,S073,integer_count,normalized,20 182 003,20 182 003,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,40,L5_040,S002,date,baseline,14.02.2025,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,41,L5_041,S045,price,baseline,"6 480,90 ₸",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,42,L5_042,S076,integer_count,baseline,7 840,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,43,L5_043,S109,mixed,baseline,"4 200 / 18,5 млн ₸","[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L5,44,L5_044,S046,price,normalized,"64,7 млн ₸","64,7 млн ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,45,L5_045,S098,mixed,baseline,"2024-03-15 / 9,1%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,46,L5_046,S015,date,baseline,2021-02-19,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,47,L5_047,S039,price,normalized,"310,5 млн теңге","310,5 млн теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,48,L5_048,S051,decimal_percent,baseline,"0,7%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L5,49,L5_049,S108,mixed,normalized,"2026-02-12 / 7,6%","2026-02-12 / 7,6%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,50,L5_050,S048,price,normalized,275 мың теңге,275 мың теңге,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,51,L5_051,S118,mixed,baseline,5 600 / 320 000 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,52,L5_052,S095,integer_count,normalized,15 млн,15 млн,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,53,L5_053,S059,decimal_percent,normalized,"54,1%","54,1%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,54,L5_054,S102,mixed,normalized,"210,50 ₸ / 3,2%","210,50 ₸ / 3,2%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,55,L5_055,S115,mixed,normalized,"16,5 млн / 5,4%","16,5 млн / 5,4%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,56,L5_056,S023,date,normalized,2023-2026,2023-2026,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,57,L5_057,S001,date,normalized,2025-01-01,2025-01-01,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,58,L5_058,S087,integer_count,baseline,72 млн,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L5,59,L5_059,S025,price,baseline,2 850 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,60,L5_060,S088,integer_count,normalized,800,800,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,61,L5_061,S049,decimal_percent,normalized,"8,6%","8,6%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,62,L5_062,S090,integer_count,normalized,185,185,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,63,L5_063,S107,mixed,baseline,"245 000 ₸ / 18,4%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,64,L5_064,S003,date,normalized,2024-03-22,2024-03-22,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,65,L5_065,S078,integer_count,normalized,320,320,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,66,L5_066,S069,decimal_percent,baseline,"15,9%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,67,L5_067,S027,price,baseline,429 368 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,68,L5_068,S008,date,baseline,18.08.2024,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,69,L5_069,S074,integer_count,baseline,2 249 500,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,70,L5_070,S119,mixed,normalized,"680,50 ₸ / 2,1%","680,50 ₸ / 2,1%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,71,L5_071,S083,integer_count,baseline,2 145 000,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,72,L5_072,S085,integer_count,baseline,540 мың,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,73,L5_073,S053,decimal_percent,baseline,"13,25%",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,74,L5_074,S054,decimal_percent,baseline,"6,3%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L5,75,L5_075,S009,date,normalized,2025-09-01,2025-09-01,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,76,L5_076,S028,price,normalized,"742,8 млрд теңге","742,8 млрд теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,77,L5_077,S080,integer_count,normalized,624 000,624 000,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,78,L5_078,S050,decimal_percent,normalized,"4,8%","4,8%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,79,L5_079,S030,price,baseline,"520,75 ₸",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,80,L5_080,S020,date,baseline,2024-07-11,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,81,L5_081,S018,date,baseline,31.05.2025,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,82,L5_082,S011,date,normalized,1993-11-15,1993-11-15,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,83,L5_083,S070,decimal_percent,normalized,"98,5%","98,5%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,84,L5_084,S114,mixed,normalized,"2024-12-07 / 1 750,80 тг","2024-12-07 / 1 750,80 тг",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,85,L5_085,S043,price,baseline,3 940 тг,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L5,86,L5_086,S035,price,normalized,"95,4 млрд ₸","95,4 млрд ₸",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,87,L5_087,S092,integer_count,baseline,42,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,88,L5_088,S037,price,normalized,31 750 ₸,31 750 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,89,L5_089,S010,date,baseline,2024-10-25,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,90,L5_090,S112,mixed,baseline,"2025-11-30 / 12,8 трлн ₸","[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L5,91,L5_091,S120,mixed,normalized,"12 500 / 96,5%","12 500 / 96,5%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,92,L5_092,S031,price,baseline,"18,6 трлн теңге","[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L5,93,L5_093,S081,integer_count,normalized,14 250,14 250,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,94,L5_094,S063,decimal_percent,baseline,"7,85%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L5,95,L5_095,S067,decimal_percent,baseline,"2,3%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L5,96,L5_096,S036,price,normalized,"190,40 теңге","190,40 теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,97,L5_097,S082,integer_count,normalized,6 290,6 290,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,98,L5_098,S032,price,normalized,46 228 ₸,46 228 ₸,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,99,L5_099,S113,mixed,baseline,18.09.2026 / 640 000,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,100,L5_100,S034,price,baseline,24 600 теңге,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,101,L5_101,S110,mixed,normalized,"2024-05-19 / 28,45 теңге","2024-05-19 / 28,45 теңге",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,102,L5_102,S061,decimal_percent,normalized,"99,1%","99,1%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,103,L5_103,S096,integer_count,normalized,250,250,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,104,L5_104,S021,date,baseline,1995-08-30,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,105,L5_105,S058,decimal_percent,baseline,"9,2%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L5,106,L5_106,S071,decimal_percent,baseline,"5,15",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,107,L5_107,S055,decimal_percent,baseline,"102,4",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,108,L5_108,S065,decimal_percent,baseline,"10,4%","[сан жоқ, тек жалғау естілді]",0,grammatical_ending,Digits and symbol dropped; orphaned Kazakh suffix spoken without stem
+L5,109,L5_109,S093,integer_count,baseline,9 650,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,110,L5_110,S105,mixed,baseline,15.11.2024 / 128 400 тг,"[сан өтіп кетті, қысқарту түсініксіз]",0,pronunciation,Digits dropped by tokenizer; unexpanded abbreviation pronounced as consonant cluster
+L5,111,L5_111,S079,integer_count,normalized,165 400,165 400,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,112,L5_112,S057,decimal_percent,normalized,"17,75%","17,75%",1,none,Key value and Kazakh grammatical ending clearly understood
+L5,113,L5_113,S097,mixed,baseline,2025-01-01 / 85 000 ₸,[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,114,L5_114,S041,price,baseline,"205,50 ₸",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,115,L5_115,S077,integer_count,normalized,1 420 000,1 420 000,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,116,L5_116,S072,decimal_percent,normalized,6%,6%,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,117,L5_117,S068,decimal_percent,normalized,94%,94%,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,118,L5_118,S086,integer_count,normalized,3-тоқсан / 4-орын,3-тоқсан / 4-орын,1,none,Key value and Kazakh grammatical ending clearly understood
+L5,119,L5_119,S060,decimal_percent,baseline,"3,05",[сан өтіп кетті],0,number_reading,Numeric tokens and symbols filtered out by MMS-TTS character vocabulary
+L5,120,L5_120,S103,mixed,normalized,"2023-2025 / 140,6 млрд теңге","2023-2025 / 140,6 млрд теңге",1,none,Key value and Kazakh grammatical ending clearly understood

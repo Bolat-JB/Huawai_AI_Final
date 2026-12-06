@@ -1,0 +1,601 @@
+listener_id,presentation_order,clip_code,sentence_id,category,condition,audio_file,key_value
+L1,1,L1_001,S045,price,baseline,outputs/audio_baseline/S045_baseline.wav,"6 480,90 ₸"
+L1,2,L1_002,S073,integer_count,normalized,outputs/audio_normalized/S073_normalized.wav,20 182 003
+L1,3,L1_003,S075,integer_count,normalized,outputs/audio_normalized/S075_normalized.wav,48 620
+L1,4,L1_004,S012,date,normalized,outputs/audio_normalized/S012_normalized.wav,2026-12-01
+L1,5,L1_005,S007,date,baseline,outputs/audio_baseline/S007_baseline.wav,2026-07-06
+L1,6,L1_006,S054,decimal_percent,baseline,outputs/audio_baseline/S054_baseline.wav,"6,3%"
+L1,7,L1_007,S010,date,baseline,outputs/audio_baseline/S010_baseline.wav,2024-10-25
+L1,8,L1_008,S104,mixed,normalized,outputs/audio_normalized/S104_normalized.wav,"34 500 / 104,2%"
+L1,9,L1_009,S025,price,normalized,outputs/audio_normalized/S025_normalized.wav,2 850 ₸
+L1,10,L1_010,S113,mixed,baseline,outputs/audio_baseline/S113_baseline.wav,18.09.2026 / 640 000
+L1,11,L1_011,S004,date,normalized,outputs/audio_normalized/S004_normalized.wav,05.04.2026
+L1,12,L1_012,S052,decimal_percent,normalized,outputs/audio_normalized/S052_normalized.wav,"4,6%"
+L1,13,L1_013,S074,integer_count,normalized,outputs/audio_normalized/S074_normalized.wav,2 249 500
+L1,14,L1_014,S089,integer_count,normalized,outputs/audio_normalized/S089_normalized.wav,1 090 450
+L1,15,L1_015,S041,price,baseline,outputs/audio_baseline/S041_baseline.wav,"205,50 ₸"
+L1,16,L1_016,S085,integer_count,baseline,outputs/audio_baseline/S085_baseline.wav,540 мың
+L1,17,L1_017,S092,integer_count,baseline,outputs/audio_baseline/S092_baseline.wav,42
+L1,18,L1_018,S022,date,baseline,outputs/audio_baseline/S022_baseline.wav,03.09.2025
+L1,19,L1_019,S103,mixed,baseline,outputs/audio_baseline/S103_baseline.wav,"2023-2025 / 140,6 млрд теңге"
+L1,20,L1_020,S105,mixed,baseline,outputs/audio_baseline/S105_baseline.wav,15.11.2024 / 128 400 тг
+L1,21,L1_021,S027,price,normalized,outputs/audio_normalized/S027_normalized.wav,429 368 ₸
+L1,22,L1_022,S058,decimal_percent,normalized,outputs/audio_normalized/S058_normalized.wav,"9,2%"
+L1,23,L1_023,S061,decimal_percent,normalized,outputs/audio_normalized/S061_normalized.wav,"99,1%"
+L1,24,L1_024,S030,price,baseline,outputs/audio_baseline/S030_baseline.wav,"520,75 ₸"
+L1,25,L1_025,S018,date,baseline,outputs/audio_baseline/S018_baseline.wav,31.05.2025
+L1,26,L1_026,S019,date,baseline,outputs/audio_baseline/S019_baseline.wav,2020-06-20
+L1,27,L1_027,S072,decimal_percent,normalized,outputs/audio_normalized/S072_normalized.wav,6%
+L1,28,L1_028,S046,price,baseline,outputs/audio_baseline/S046_baseline.wav,"64,7 млн ₸"
+L1,29,L1_029,S098,mixed,normalized,outputs/audio_normalized/S098_normalized.wav,"2024-03-15 / 9,1%"
+L1,30,L1_030,S076,integer_count,normalized,outputs/audio_normalized/S076_normalized.wav,7 840
+L1,31,L1_031,S062,decimal_percent,baseline,outputs/audio_baseline/S062_baseline.wav,"62,4%"
+L1,32,L1_032,S064,decimal_percent,baseline,outputs/audio_baseline/S064_baseline.wav,"2,96"
+L1,33,L1_033,S066,decimal_percent,normalized,outputs/audio_normalized/S066_normalized.wav,"1,08"
+L1,34,L1_034,S094,integer_count,normalized,outputs/audio_normalized/S094_normalized.wav,3 млрд
+L1,35,L1_035,S029,price,normalized,outputs/audio_normalized/S029_normalized.wav,12 400 тг
+L1,36,L1_036,S024,date,baseline,outputs/audio_baseline/S024_baseline.wav,2025-11-28
+L1,37,L1_037,S079,integer_count,baseline,outputs/audio_baseline/S079_baseline.wav,165 400
+L1,38,L1_038,S108,mixed,baseline,outputs/audio_baseline/S108_baseline.wav,"2026-02-12 / 7,6%"
+L1,39,L1_039,S013,date,normalized,outputs/audio_normalized/S013_normalized.wav,2022-2025
+L1,40,L1_040,S091,integer_count,baseline,outputs/audio_baseline/S091_baseline.wav,3 412
+L1,41,L1_041,S095,integer_count,normalized,outputs/audio_normalized/S095_normalized.wav,15 млн
+L1,42,L1_042,S028,price,baseline,outputs/audio_baseline/S028_baseline.wav,"742,8 млрд теңге"
+L1,43,L1_043,S082,integer_count,baseline,outputs/audio_baseline/S082_baseline.wav,6 290
+L1,44,L1_044,S087,integer_count,baseline,outputs/audio_baseline/S087_baseline.wav,72 млн
+L1,45,L1_045,S017,date,baseline,outputs/audio_baseline/S017_baseline.wav,2019-04-10
+L1,46,L1_046,S011,date,baseline,outputs/audio_baseline/S011_baseline.wav,1993-11-15
+L1,47,L1_047,S036,price,normalized,outputs/audio_normalized/S036_normalized.wav,"190,40 теңге"
+L1,48,L1_048,S080,integer_count,baseline,outputs/audio_baseline/S080_baseline.wav,624 000
+L1,49,L1_049,S043,price,normalized,outputs/audio_normalized/S043_normalized.wav,3 940 тг
+L1,50,L1_050,S051,decimal_percent,baseline,outputs/audio_baseline/S051_baseline.wav,"0,7%"
+L1,51,L1_051,S120,mixed,normalized,outputs/audio_normalized/S120_normalized.wav,"12 500 / 96,5%"
+L1,52,L1_052,S110,mixed,baseline,outputs/audio_baseline/S110_baseline.wav,"2024-05-19 / 28,45 теңге"
+L1,53,L1_053,S096,integer_count,normalized,outputs/audio_normalized/S096_normalized.wav,250
+L1,54,L1_054,S109,mixed,normalized,outputs/audio_normalized/S109_normalized.wav,"4 200 / 18,5 млн ₸"
+L1,55,L1_055,S005,date,normalized,outputs/audio_normalized/S005_normalized.wav,2023-05-09
+L1,56,L1_056,S053,decimal_percent,normalized,outputs/audio_normalized/S053_normalized.wav,"13,25%"
+L1,57,L1_057,S032,price,baseline,outputs/audio_baseline/S032_baseline.wav,46 228 ₸
+L1,58,L1_058,S067,decimal_percent,normalized,outputs/audio_normalized/S067_normalized.wav,"2,3%"
+L1,59,L1_059,S107,mixed,baseline,outputs/audio_baseline/S107_baseline.wav,"245 000 ₸ / 18,4%"
+L1,60,L1_060,S006,date,normalized,outputs/audio_normalized/S006_normalized.wav,2025-06-30
+L1,61,L1_061,S037,price,baseline,outputs/audio_baseline/S037_baseline.wav,31 750 ₸
+L1,62,L1_062,S057,decimal_percent,normalized,outputs/audio_normalized/S057_normalized.wav,"17,75%"
+L1,63,L1_063,S016,date,baseline,outputs/audio_baseline/S016_baseline.wav,27.03.2026
+L1,64,L1_064,S008,date,normalized,outputs/audio_normalized/S008_normalized.wav,18.08.2024
+L1,65,L1_065,S031,price,baseline,outputs/audio_baseline/S031_baseline.wav,"18,6 трлн теңге"
+L1,66,L1_066,S040,price,normalized,outputs/audio_normalized/S040_normalized.wav,515 000 ₸
+L1,67,L1_067,S047,price,normalized,outputs/audio_normalized/S047_normalized.wav,4 590 тг
+L1,68,L1_068,S101,mixed,baseline,outputs/audio_baseline/S101_baseline.wav,2026-04-20 / 1 500
+L1,69,L1_069,S003,date,baseline,outputs/audio_baseline/S003_baseline.wav,2024-03-22
+L1,70,L1_070,S063,decimal_percent,normalized,outputs/audio_normalized/S063_normalized.wav,"7,85%"
+L1,71,L1_071,S042,price,baseline,outputs/audio_baseline/S042_baseline.wav,"1,4 млрд теңге"
+L1,72,L1_072,S099,mixed,baseline,outputs/audio_baseline/S099_baseline.wav,"10.06.2025 / 3,2 млрд ₸"
+L1,73,L1_073,S106,mixed,baseline,outputs/audio_baseline/S106_baseline.wav,2025-10-05 / 280 мың
+L1,74,L1_074,S070,decimal_percent,baseline,outputs/audio_baseline/S070_baseline.wav,"98,5%"
+L1,75,L1_075,S090,integer_count,baseline,outputs/audio_baseline/S090_baseline.wav,185
+L1,76,L1_076,S048,price,baseline,outputs/audio_baseline/S048_baseline.wav,275 мың теңге
+L1,77,L1_077,S118,mixed,normalized,outputs/audio_normalized/S118_normalized.wav,5 600 / 320 000 ₸
+L1,78,L1_078,S026,price,normalized,outputs/audio_normalized/S026_normalized.wav,"465,50 теңге"
+L1,79,L1_079,S078,integer_count,normalized,outputs/audio_normalized/S078_normalized.wav,320
+L1,80,L1_080,S084,integer_count,normalized,outputs/audio_normalized/S084_normalized.wav,21 млн
+L1,81,L1_081,S039,price,normalized,outputs/audio_normalized/S039_normalized.wav,"310,5 млн теңге"
+L1,82,L1_082,S117,mixed,normalized,outputs/audio_normalized/S117_normalized.wav,"2026-03-03 / 14,25%"
+L1,83,L1_083,S014,date,normalized,outputs/audio_normalized/S014_normalized.wav,12.01.2024
+L1,84,L1_084,S086,integer_count,normalized,outputs/audio_normalized/S086_normalized.wav,3-тоқсан / 4-орын
+L1,85,L1_085,S023,date,baseline,outputs/audio_baseline/S023_baseline.wav,2023-2026
+L1,86,L1_086,S065,decimal_percent,baseline,outputs/audio_baseline/S065_baseline.wav,"10,4%"
+L1,87,L1_087,S034,price,normalized,outputs/audio_normalized/S034_normalized.wav,24 600 теңге
+L1,88,L1_088,S001,date,normalized,outputs/audio_normalized/S001_normalized.wav,2025-01-01
+L1,89,L1_089,S059,decimal_percent,normalized,outputs/audio_normalized/S059_normalized.wav,"54,1%"
+L1,90,L1_090,S116,mixed,normalized,outputs/audio_normalized/S116_normalized.wav,"950 / 42,3 млрд теңге"
+L1,91,L1_091,S056,decimal_percent,normalized,outputs/audio_normalized/S056_normalized.wav,"11,5%"
+L1,92,L1_092,S038,price,baseline,outputs/audio_baseline/S038_baseline.wav,8 920 тг
+L1,93,L1_093,S100,mixed,normalized,outputs/audio_normalized/S100_normalized.wav,"12 800 ₸ / 4,5%"
+L1,94,L1_094,S044,price,normalized,outputs/audio_normalized/S044_normalized.wav,132 800 теңге
+L1,95,L1_095,S083,integer_count,baseline,outputs/audio_baseline/S083_baseline.wav,2 145 000
+L1,96,L1_096,S035,price,normalized,outputs/audio_normalized/S035_normalized.wav,"95,4 млрд ₸"
+L1,97,L1_097,S097,mixed,normalized,outputs/audio_normalized/S097_normalized.wav,2025-01-01 / 85 000 ₸
+L1,98,L1_098,S069,decimal_percent,normalized,outputs/audio_normalized/S069_normalized.wav,"15,9%"
+L1,99,L1_099,S115,mixed,normalized,outputs/audio_normalized/S115_normalized.wav,"16,5 млн / 5,4%"
+L1,100,L1_100,S119,mixed,baseline,outputs/audio_baseline/S119_baseline.wav,"680,50 ₸ / 2,1%"
+L1,101,L1_101,S093,integer_count,baseline,outputs/audio_baseline/S093_baseline.wav,9 650
+L1,102,L1_102,S114,mixed,normalized,outputs/audio_normalized/S114_normalized.wav,"2024-12-07 / 1 750,80 тг"
+L1,103,L1_103,S002,date,baseline,outputs/audio_baseline/S002_baseline.wav,14.02.2025
+L1,104,L1_104,S071,decimal_percent,baseline,outputs/audio_baseline/S071_baseline.wav,"5,15"
+L1,105,L1_105,S033,price,baseline,outputs/audio_baseline/S033_baseline.wav,"185,25 тг"
+L1,106,L1_106,S068,decimal_percent,baseline,outputs/audio_baseline/S068_baseline.wav,94%
+L1,107,L1_107,S060,decimal_percent,baseline,outputs/audio_baseline/S060_baseline.wav,"3,05"
+L1,108,L1_108,S112,mixed,normalized,outputs/audio_normalized/S112_normalized.wav,"2025-11-30 / 12,8 трлн ₸"
+L1,109,L1_109,S049,decimal_percent,baseline,outputs/audio_baseline/S049_baseline.wav,"8,6%"
+L1,110,L1_110,S050,decimal_percent,baseline,outputs/audio_baseline/S050_baseline.wav,"4,8%"
+L1,111,L1_111,S009,date,normalized,outputs/audio_normalized/S009_normalized.wav,2025-09-01
+L1,112,L1_112,S077,integer_count,baseline,outputs/audio_baseline/S077_baseline.wav,1 420 000
+L1,113,L1_113,S055,decimal_percent,baseline,outputs/audio_baseline/S055_baseline.wav,"102,4"
+L1,114,L1_114,S088,integer_count,baseline,outputs/audio_baseline/S088_baseline.wav,800
+L1,115,L1_115,S102,mixed,baseline,outputs/audio_baseline/S102_baseline.wav,"210,50 ₸ / 3,2%"
+L1,116,L1_116,S021,date,normalized,outputs/audio_normalized/S021_normalized.wav,1995-08-30
+L1,117,L1_117,S081,integer_count,normalized,outputs/audio_normalized/S081_normalized.wav,14 250
+L1,118,L1_118,S020,date,normalized,outputs/audio_normalized/S020_normalized.wav,2024-07-11
+L1,119,L1_119,S015,date,normalized,outputs/audio_normalized/S015_normalized.wav,2021-02-19
+L1,120,L1_120,S111,mixed,baseline,outputs/audio_baseline/S111_baseline.wav,"820 / 11,3%"
+L2,1,L2_001,S064,decimal_percent,baseline,outputs/audio_baseline/S064_baseline.wav,"2,96"
+L2,2,L2_002,S095,integer_count,normalized,outputs/audio_normalized/S095_normalized.wav,15 млн
+L2,3,L2_003,S091,integer_count,normalized,outputs/audio_normalized/S091_normalized.wav,3 412
+L2,4,L2_004,S086,integer_count,baseline,outputs/audio_baseline/S086_baseline.wav,3-тоқсан / 4-орын
+L2,5,L2_005,S027,price,baseline,outputs/audio_baseline/S027_baseline.wav,429 368 ₸
+L2,6,L2_006,S114,mixed,baseline,outputs/audio_baseline/S114_baseline.wav,"2024-12-07 / 1 750,80 тг"
+L2,7,L2_007,S042,price,normalized,outputs/audio_normalized/S042_normalized.wav,"1,4 млрд теңге"
+L2,8,L2_008,S115,mixed,normalized,outputs/audio_normalized/S115_normalized.wav,"16,5 млн / 5,4%"
+L2,9,L2_009,S105,mixed,baseline,outputs/audio_baseline/S105_baseline.wav,15.11.2024 / 128 400 тг
+L2,10,L2_010,S065,decimal_percent,normalized,outputs/audio_normalized/S065_normalized.wav,"10,4%"
+L2,11,L2_011,S015,date,normalized,outputs/audio_normalized/S015_normalized.wav,2021-02-19
+L2,12,L2_012,S066,decimal_percent,baseline,outputs/audio_baseline/S066_baseline.wav,"1,08"
+L2,13,L2_013,S082,integer_count,normalized,outputs/audio_normalized/S082_normalized.wav,6 290
+L2,14,L2_014,S093,integer_count,baseline,outputs/audio_baseline/S093_baseline.wav,9 650
+L2,15,L2_015,S030,price,baseline,outputs/audio_baseline/S030_baseline.wav,"520,75 ₸"
+L2,16,L2_016,S009,date,baseline,outputs/audio_baseline/S009_baseline.wav,2025-09-01
+L2,17,L2_017,S039,price,normalized,outputs/audio_normalized/S039_normalized.wav,"310,5 млн теңге"
+L2,18,L2_018,S017,date,normalized,outputs/audio_normalized/S017_normalized.wav,2019-04-10
+L2,19,L2_019,S023,date,normalized,outputs/audio_normalized/S023_normalized.wav,2023-2026
+L2,20,L2_020,S026,price,baseline,outputs/audio_baseline/S026_baseline.wav,"465,50 теңге"
+L2,21,L2_021,S073,integer_count,normalized,outputs/audio_normalized/S073_normalized.wav,20 182 003
+L2,22,L2_022,S003,date,normalized,outputs/audio_normalized/S003_normalized.wav,2024-03-22
+L2,23,L2_023,S096,integer_count,baseline,outputs/audio_baseline/S096_baseline.wav,250
+L2,24,L2_024,S081,integer_count,baseline,outputs/audio_baseline/S081_baseline.wav,14 250
+L2,25,L2_025,S020,date,baseline,outputs/audio_baseline/S020_baseline.wav,2024-07-11
+L2,26,L2_026,S074,integer_count,normalized,outputs/audio_normalized/S074_normalized.wav,2 249 500
+L2,27,L2_027,S072,decimal_percent,normalized,outputs/audio_normalized/S072_normalized.wav,6%
+L2,28,L2_028,S077,integer_count,baseline,outputs/audio_baseline/S077_baseline.wav,1 420 000
+L2,29,L2_029,S029,price,normalized,outputs/audio_normalized/S029_normalized.wav,12 400 тг
+L2,30,L2_030,S101,mixed,normalized,outputs/audio_normalized/S101_normalized.wav,2026-04-20 / 1 500
+L2,31,L2_031,S054,decimal_percent,baseline,outputs/audio_baseline/S054_baseline.wav,"6,3%"
+L2,32,L2_032,S016,date,baseline,outputs/audio_baseline/S016_baseline.wav,27.03.2026
+L2,33,L2_033,S040,price,baseline,outputs/audio_baseline/S040_baseline.wav,515 000 ₸
+L2,34,L2_034,S005,date,baseline,outputs/audio_baseline/S005_baseline.wav,2023-05-09
+L2,35,L2_035,S080,integer_count,baseline,outputs/audio_baseline/S080_baseline.wav,624 000
+L2,36,L2_036,S006,date,normalized,outputs/audio_normalized/S006_normalized.wav,2025-06-30
+L2,37,L2_037,S041,price,normalized,outputs/audio_normalized/S041_normalized.wav,"205,50 ₸"
+L2,38,L2_038,S100,mixed,baseline,outputs/audio_baseline/S100_baseline.wav,"12 800 ₸ / 4,5%"
+L2,39,L2_039,S011,date,baseline,outputs/audio_baseline/S011_baseline.wav,1993-11-15
+L2,40,L2_040,S067,decimal_percent,normalized,outputs/audio_normalized/S067_normalized.wav,"2,3%"
+L2,41,L2_041,S033,price,baseline,outputs/audio_baseline/S033_baseline.wav,"185,25 тг"
+L2,42,L2_042,S079,integer_count,baseline,outputs/audio_baseline/S079_baseline.wav,165 400
+L2,43,L2_043,S068,decimal_percent,baseline,outputs/audio_baseline/S068_baseline.wav,94%
+L2,44,L2_044,S076,integer_count,normalized,outputs/audio_normalized/S076_normalized.wav,7 840
+L2,45,L2_045,S061,decimal_percent,baseline,outputs/audio_baseline/S061_baseline.wav,"99,1%"
+L2,46,L2_046,S021,date,baseline,outputs/audio_baseline/S021_baseline.wav,1995-08-30
+L2,47,L2_047,S089,integer_count,baseline,outputs/audio_baseline/S089_baseline.wav,1 090 450
+L2,48,L2_048,S035,price,baseline,outputs/audio_baseline/S035_baseline.wav,"95,4 млрд ₸"
+L2,49,L2_049,S048,price,normalized,outputs/audio_normalized/S048_normalized.wav,275 мың теңге
+L2,50,L2_050,S038,price,baseline,outputs/audio_baseline/S038_baseline.wav,8 920 тг
+L2,51,L2_051,S004,date,baseline,outputs/audio_baseline/S004_baseline.wav,05.04.2026
+L2,52,L2_052,S099,mixed,baseline,outputs/audio_baseline/S099_baseline.wav,"10.06.2025 / 3,2 млрд ₸"
+L2,53,L2_053,S019,date,baseline,outputs/audio_baseline/S019_baseline.wav,2020-06-20
+L2,54,L2_054,S106,mixed,normalized,outputs/audio_normalized/S106_normalized.wav,2025-10-05 / 280 мың
+L2,55,L2_055,S107,mixed,normalized,outputs/audio_normalized/S107_normalized.wav,"245 000 ₸ / 18,4%"
+L2,56,L2_056,S088,integer_count,normalized,outputs/audio_normalized/S088_normalized.wav,800
+L2,57,L2_057,S113,mixed,normalized,outputs/audio_normalized/S113_normalized.wav,18.09.2026 / 640 000
+L2,58,L2_058,S043,price,normalized,outputs/audio_normalized/S043_normalized.wav,3 940 тг
+L2,59,L2_059,S090,integer_count,normalized,outputs/audio_normalized/S090_normalized.wav,185
+L2,60,L2_060,S051,decimal_percent,normalized,outputs/audio_normalized/S051_normalized.wav,"0,7%"
+L2,61,L2_061,S047,price,baseline,outputs/audio_baseline/S047_baseline.wav,4 590 тг
+L2,62,L2_062,S075,integer_count,baseline,outputs/audio_baseline/S075_baseline.wav,48 620
+L2,63,L2_063,S045,price,normalized,outputs/audio_normalized/S045_normalized.wav,"6 480,90 ₸"
+L2,64,L2_064,S092,integer_count,baseline,outputs/audio_baseline/S092_baseline.wav,42
+L2,65,L2_065,S037,price,baseline,outputs/audio_baseline/S037_baseline.wav,31 750 ₸
+L2,66,L2_066,S059,decimal_percent,baseline,outputs/audio_baseline/S059_baseline.wav,"54,1%"
+L2,67,L2_067,S034,price,normalized,outputs/audio_normalized/S034_normalized.wav,24 600 теңге
+L2,68,L2_068,S050,decimal_percent,normalized,outputs/audio_normalized/S050_normalized.wav,"4,8%"
+L2,69,L2_069,S001,date,baseline,outputs/audio_baseline/S001_baseline.wav,2025-01-01
+L2,70,L2_070,S049,decimal_percent,baseline,outputs/audio_baseline/S049_baseline.wav,"8,6%"
+L2,71,L2_071,S078,integer_count,baseline,outputs/audio_baseline/S078_baseline.wav,320
+L2,72,L2_072,S103,mixed,normalized,outputs/audio_normalized/S103_normalized.wav,"2023-2025 / 140,6 млрд теңге"
+L2,73,L2_073,S102,mixed,baseline,outputs/audio_baseline/S102_baseline.wav,"210,50 ₸ / 3,2%"
+L2,74,L2_074,S028,price,normalized,outputs/audio_normalized/S028_normalized.wav,"742,8 млрд теңге"
+L2,75,L2_075,S062,decimal_percent,normalized,outputs/audio_normalized/S062_normalized.wav,"62,4%"
+L2,76,L2_076,S063,decimal_percent,normalized,outputs/audio_normalized/S063_normalized.wav,"7,85%"
+L2,77,L2_077,S111,mixed,baseline,outputs/audio_baseline/S111_baseline.wav,"820 / 11,3%"
+L2,78,L2_078,S022,date,baseline,outputs/audio_baseline/S022_baseline.wav,03.09.2025
+L2,79,L2_079,S031,price,normalized,outputs/audio_normalized/S031_normalized.wav,"18,6 трлн теңге"
+L2,80,L2_080,S012,date,normalized,outputs/audio_normalized/S012_normalized.wav,2026-12-01
+L2,81,L2_081,S002,date,normalized,outputs/audio_normalized/S002_normalized.wav,14.02.2025
+L2,82,L2_082,S070,decimal_percent,normalized,outputs/audio_normalized/S070_normalized.wav,"98,5%"
+L2,83,L2_083,S108,mixed,baseline,outputs/audio_baseline/S108_baseline.wav,"2026-02-12 / 7,6%"
+L2,84,L2_084,S120,mixed,baseline,outputs/audio_baseline/S120_baseline.wav,"12 500 / 96,5%"
+L2,85,L2_085,S071,decimal_percent,baseline,outputs/audio_baseline/S071_baseline.wav,"5,15"
+L2,86,L2_086,S057,decimal_percent,baseline,outputs/audio_baseline/S057_baseline.wav,"17,75%"
+L2,87,L2_087,S010,date,normalized,outputs/audio_normalized/S010_normalized.wav,2024-10-25
+L2,88,L2_088,S098,mixed,baseline,outputs/audio_baseline/S098_baseline.wav,"2024-03-15 / 9,1%"
+L2,89,L2_089,S110,mixed,normalized,outputs/audio_normalized/S110_normalized.wav,"2024-05-19 / 28,45 теңге"
+L2,90,L2_090,S036,price,baseline,outputs/audio_baseline/S036_baseline.wav,"190,40 теңге"
+L2,91,L2_091,S024,date,baseline,outputs/audio_baseline/S024_baseline.wav,2025-11-28
+L2,92,L2_092,S112,mixed,baseline,outputs/audio_baseline/S112_baseline.wav,"2025-11-30 / 12,8 трлн ₸"
+L2,93,L2_093,S018,date,normalized,outputs/audio_normalized/S018_normalized.wav,31.05.2025
+L2,94,L2_094,S058,decimal_percent,baseline,outputs/audio_baseline/S058_baseline.wav,"9,2%"
+L2,95,L2_095,S069,decimal_percent,normalized,outputs/audio_normalized/S069_normalized.wav,"15,9%"
+L2,96,L2_096,S097,mixed,normalized,outputs/audio_normalized/S097_normalized.wav,2025-01-01 / 85 000 ₸
+L2,97,L2_097,S118,mixed,normalized,outputs/audio_normalized/S118_normalized.wav,5 600 / 320 000 ₸
+L2,98,L2_098,S032,price,normalized,outputs/audio_normalized/S032_normalized.wav,46 228 ₸
+L2,99,L2_099,S014,date,baseline,outputs/audio_baseline/S014_baseline.wav,12.01.2024
+L2,100,L2_100,S044,price,baseline,outputs/audio_baseline/S044_baseline.wav,132 800 теңге
+L2,101,L2_101,S109,mixed,normalized,outputs/audio_normalized/S109_normalized.wav,"4 200 / 18,5 млн ₸"
+L2,102,L2_102,S052,decimal_percent,baseline,outputs/audio_baseline/S052_baseline.wav,"4,6%"
+L2,103,L2_103,S008,date,normalized,outputs/audio_normalized/S008_normalized.wav,18.08.2024
+L2,104,L2_104,S116,mixed,baseline,outputs/audio_baseline/S116_baseline.wav,"950 / 42,3 млрд теңге"
+L2,105,L2_105,S083,integer_count,normalized,outputs/audio_normalized/S083_normalized.wav,2 145 000
+L2,106,L2_106,S084,integer_count,normalized,outputs/audio_normalized/S084_normalized.wav,21 млн
+L2,107,L2_107,S087,integer_count,normalized,outputs/audio_normalized/S087_normalized.wav,72 млн
+L2,108,L2_108,S007,date,normalized,outputs/audio_normalized/S007_normalized.wav,2026-07-06
+L2,109,L2_109,S094,integer_count,baseline,outputs/audio_baseline/S094_baseline.wav,3 млрд
+L2,110,L2_110,S060,decimal_percent,normalized,outputs/audio_normalized/S060_normalized.wav,"3,05"
+L2,111,L2_111,S119,mixed,normalized,outputs/audio_normalized/S119_normalized.wav,"680,50 ₸ / 2,1%"
+L2,112,L2_112,S055,decimal_percent,normalized,outputs/audio_normalized/S055_normalized.wav,"102,4"
+L2,113,L2_113,S046,price,baseline,outputs/audio_baseline/S046_baseline.wav,"64,7 млн ₸"
+L2,114,L2_114,S056,decimal_percent,normalized,outputs/audio_normalized/S056_normalized.wav,"11,5%"
+L2,115,L2_115,S085,integer_count,normalized,outputs/audio_normalized/S085_normalized.wav,540 мың
+L2,116,L2_116,S117,mixed,baseline,outputs/audio_baseline/S117_baseline.wav,"2026-03-03 / 14,25%"
+L2,117,L2_117,S013,date,normalized,outputs/audio_normalized/S013_normalized.wav,2022-2025
+L2,118,L2_118,S025,price,normalized,outputs/audio_normalized/S025_normalized.wav,2 850 ₸
+L2,119,L2_119,S053,decimal_percent,baseline,outputs/audio_baseline/S053_baseline.wav,"13,25%"
+L2,120,L2_120,S104,mixed,normalized,outputs/audio_normalized/S104_normalized.wav,"34 500 / 104,2%"
+L3,1,L3_001,S026,price,normalized,outputs/audio_normalized/S026_normalized.wav,"465,50 теңге"
+L3,2,L3_002,S019,date,normalized,outputs/audio_normalized/S019_normalized.wav,2020-06-20
+L3,3,L3_003,S093,integer_count,normalized,outputs/audio_normalized/S093_normalized.wav,9 650
+L3,4,L3_004,S097,mixed,baseline,outputs/audio_baseline/S097_baseline.wav,2025-01-01 / 85 000 ₸
+L3,5,L3_005,S083,integer_count,baseline,outputs/audio_baseline/S083_baseline.wav,2 145 000
+L3,6,L3_006,S090,integer_count,normalized,outputs/audio_normalized/S090_normalized.wav,185
+L3,7,L3_007,S107,mixed,baseline,outputs/audio_baseline/S107_baseline.wav,"245 000 ₸ / 18,4%"
+L3,8,L3_008,S031,price,normalized,outputs/audio_normalized/S031_normalized.wav,"18,6 трлн теңге"
+L3,9,L3_009,S054,decimal_percent,normalized,outputs/audio_normalized/S054_normalized.wav,"6,3%"
+L3,10,L3_010,S088,integer_count,baseline,outputs/audio_baseline/S088_baseline.wav,800
+L3,11,L3_011,S064,decimal_percent,normalized,outputs/audio_normalized/S064_normalized.wav,"2,96"
+L3,12,L3_012,S077,integer_count,normalized,outputs/audio_normalized/S077_normalized.wav,1 420 000
+L3,13,L3_013,S067,decimal_percent,baseline,outputs/audio_baseline/S067_baseline.wav,"2,3%"
+L3,14,L3_014,S025,price,baseline,outputs/audio_baseline/S025_baseline.wav,2 850 ₸
+L3,15,L3_015,S056,decimal_percent,baseline,outputs/audio_baseline/S056_baseline.wav,"11,5%"
+L3,16,L3_016,S051,decimal_percent,normalized,outputs/audio_normalized/S051_normalized.wav,"0,7%"
+L3,17,L3_017,S066,decimal_percent,baseline,outputs/audio_baseline/S066_baseline.wav,"1,08"
+L3,18,L3_018,S096,integer_count,baseline,outputs/audio_baseline/S096_baseline.wav,250
+L3,19,L3_019,S116,mixed,baseline,outputs/audio_baseline/S116_baseline.wav,"950 / 42,3 млрд теңге"
+L3,20,L3_020,S004,date,normalized,outputs/audio_normalized/S004_normalized.wav,05.04.2026
+L3,21,L3_021,S106,mixed,normalized,outputs/audio_normalized/S106_normalized.wav,2025-10-05 / 280 мың
+L3,22,L3_022,S047,price,normalized,outputs/audio_normalized/S047_normalized.wav,4 590 тг
+L3,23,L3_023,S058,decimal_percent,normalized,outputs/audio_normalized/S058_normalized.wav,"9,2%"
+L3,24,L3_024,S022,date,baseline,outputs/audio_baseline/S022_baseline.wav,03.09.2025
+L3,25,L3_025,S030,price,normalized,outputs/audio_normalized/S030_normalized.wav,"520,75 ₸"
+L3,26,L3_026,S075,integer_count,normalized,outputs/audio_normalized/S075_normalized.wav,48 620
+L3,27,L3_027,S118,mixed,normalized,outputs/audio_normalized/S118_normalized.wav,5 600 / 320 000 ₸
+L3,28,L3_028,S102,mixed,normalized,outputs/audio_normalized/S102_normalized.wav,"210,50 ₸ / 3,2%"
+L3,29,L3_029,S119,mixed,baseline,outputs/audio_baseline/S119_baseline.wav,"680,50 ₸ / 2,1%"
+L3,30,L3_030,S041,price,baseline,outputs/audio_baseline/S041_baseline.wav,"205,50 ₸"
+L3,31,L3_031,S029,price,baseline,outputs/audio_baseline/S029_baseline.wav,12 400 тг
+L3,32,L3_032,S117,mixed,normalized,outputs/audio_normalized/S117_normalized.wav,"2026-03-03 / 14,25%"
+L3,33,L3_033,S011,date,normalized,outputs/audio_normalized/S011_normalized.wav,1993-11-15
+L3,34,L3_034,S040,price,baseline,outputs/audio_baseline/S040_baseline.wav,515 000 ₸
+L3,35,L3_035,S049,decimal_percent,baseline,outputs/audio_baseline/S049_baseline.wav,"8,6%"
+L3,36,L3_036,S099,mixed,baseline,outputs/audio_baseline/S099_baseline.wav,"10.06.2025 / 3,2 млрд ₸"
+L3,37,L3_037,S050,decimal_percent,baseline,outputs/audio_baseline/S050_baseline.wav,"4,8%"
+L3,38,L3_038,S042,price,baseline,outputs/audio_baseline/S042_baseline.wav,"1,4 млрд теңге"
+L3,39,L3_039,S074,integer_count,baseline,outputs/audio_baseline/S074_baseline.wav,2 249 500
+L3,40,L3_040,S016,date,normalized,outputs/audio_normalized/S016_normalized.wav,27.03.2026
+L3,41,L3_041,S087,integer_count,normalized,outputs/audio_normalized/S087_normalized.wav,72 млн
+L3,42,L3_042,S023,date,baseline,outputs/audio_baseline/S023_baseline.wav,2023-2026
+L3,43,L3_043,S062,decimal_percent,baseline,outputs/audio_baseline/S062_baseline.wav,"62,4%"
+L3,44,L3_044,S052,decimal_percent,normalized,outputs/audio_normalized/S052_normalized.wav,"4,6%"
+L3,45,L3_045,S092,integer_count,normalized,outputs/audio_normalized/S092_normalized.wav,42
+L3,46,L3_046,S053,decimal_percent,baseline,outputs/audio_baseline/S053_baseline.wav,"13,25%"
+L3,47,L3_047,S108,mixed,normalized,outputs/audio_normalized/S108_normalized.wav,"2026-02-12 / 7,6%"
+L3,48,L3_048,S061,decimal_percent,normalized,outputs/audio_normalized/S061_normalized.wav,"99,1%"
+L3,49,L3_049,S072,decimal_percent,baseline,outputs/audio_baseline/S072_baseline.wav,6%
+L3,50,L3_050,S060,decimal_percent,baseline,outputs/audio_baseline/S060_baseline.wav,"3,05"
+L3,51,L3_051,S038,price,normalized,outputs/audio_normalized/S038_normalized.wav,8 920 тг
+L3,52,L3_052,S024,date,normalized,outputs/audio_normalized/S024_normalized.wav,2025-11-28
+L3,53,L3_053,S003,date,baseline,outputs/audio_baseline/S003_baseline.wav,2024-03-22
+L3,54,L3_054,S098,mixed,baseline,outputs/audio_baseline/S098_baseline.wav,"2024-03-15 / 9,1%"
+L3,55,L3_055,S115,mixed,baseline,outputs/audio_baseline/S115_baseline.wav,"16,5 млн / 5,4%"
+L3,56,L3_056,S109,mixed,baseline,outputs/audio_baseline/S109_baseline.wav,"4 200 / 18,5 млн ₸"
+L3,57,L3_057,S005,date,normalized,outputs/audio_normalized/S005_normalized.wav,2023-05-09
+L3,58,L3_058,S008,date,baseline,outputs/audio_baseline/S008_baseline.wav,18.08.2024
+L3,59,L3_059,S114,mixed,normalized,outputs/audio_normalized/S114_normalized.wav,"2024-12-07 / 1 750,80 тг"
+L3,60,L3_060,S076,integer_count,baseline,outputs/audio_baseline/S076_baseline.wav,7 840
+L3,61,L3_061,S113,mixed,baseline,outputs/audio_baseline/S113_baseline.wav,18.09.2026 / 640 000
+L3,62,L3_062,S046,price,baseline,outputs/audio_baseline/S046_baseline.wav,"64,7 млн ₸"
+L3,63,L3_063,S095,integer_count,baseline,outputs/audio_baseline/S095_baseline.wav,15 млн
+L3,64,L3_064,S103,mixed,normalized,outputs/audio_normalized/S103_normalized.wav,"2023-2025 / 140,6 млрд теңге"
+L3,65,L3_065,S104,mixed,baseline,outputs/audio_baseline/S104_baseline.wav,"34 500 / 104,2%"
+L3,66,L3_066,S082,integer_count,baseline,outputs/audio_baseline/S082_baseline.wav,6 290
+L3,67,L3_067,S110,mixed,baseline,outputs/audio_baseline/S110_baseline.wav,"2024-05-19 / 28,45 теңге"
+L3,68,L3_068,S043,price,normalized,outputs/audio_normalized/S043_normalized.wav,3 940 тг
+L3,69,L3_069,S001,date,baseline,outputs/audio_baseline/S001_baseline.wav,2025-01-01
+L3,70,L3_070,S006,date,normalized,outputs/audio_normalized/S006_normalized.wav,2025-06-30
+L3,71,L3_071,S036,price,normalized,outputs/audio_normalized/S036_normalized.wav,"190,40 теңге"
+L3,72,L3_072,S055,decimal_percent,normalized,outputs/audio_normalized/S055_normalized.wav,"102,4"
+L3,73,L3_073,S012,date,baseline,outputs/audio_baseline/S012_baseline.wav,2026-12-01
+L3,74,L3_074,S007,date,normalized,outputs/audio_normalized/S007_normalized.wav,2026-07-06
+L3,75,L3_075,S033,price,normalized,outputs/audio_normalized/S033_normalized.wav,"185,25 тг"
+L3,76,L3_076,S063,decimal_percent,normalized,outputs/audio_normalized/S063_normalized.wav,"7,85%"
+L3,77,L3_077,S112,mixed,normalized,outputs/audio_normalized/S112_normalized.wav,"2025-11-30 / 12,8 трлн ₸"
+L3,78,L3_078,S089,integer_count,baseline,outputs/audio_baseline/S089_baseline.wav,1 090 450
+L3,79,L3_079,S081,integer_count,baseline,outputs/audio_baseline/S081_baseline.wav,14 250
+L3,80,L3_080,S044,price,normalized,outputs/audio_normalized/S044_normalized.wav,132 800 теңге
+L3,81,L3_081,S027,price,baseline,outputs/audio_baseline/S027_baseline.wav,429 368 ₸
+L3,82,L3_082,S078,integer_count,normalized,outputs/audio_normalized/S078_normalized.wav,320
+L3,83,L3_083,S105,mixed,normalized,outputs/audio_normalized/S105_normalized.wav,15.11.2024 / 128 400 тг
+L3,84,L3_084,S035,price,baseline,outputs/audio_baseline/S035_baseline.wav,"95,4 млрд ₸"
+L3,85,L3_085,S020,date,baseline,outputs/audio_baseline/S020_baseline.wav,2024-07-11
+L3,86,L3_086,S094,integer_count,normalized,outputs/audio_normalized/S094_normalized.wav,3 млрд
+L3,87,L3_087,S101,mixed,normalized,outputs/audio_normalized/S101_normalized.wav,2026-04-20 / 1 500
+L3,88,L3_088,S015,date,baseline,outputs/audio_baseline/S015_baseline.wav,2021-02-19
+L3,89,L3_089,S111,mixed,normalized,outputs/audio_normalized/S111_normalized.wav,"820 / 11,3%"
+L3,90,L3_090,S018,date,baseline,outputs/audio_baseline/S018_baseline.wav,31.05.2025
+L3,91,L3_091,S014,date,baseline,outputs/audio_baseline/S014_baseline.wav,12.01.2024
+L3,92,L3_092,S085,integer_count,baseline,outputs/audio_baseline/S085_baseline.wav,540 мың
+L3,93,L3_093,S100,mixed,normalized,outputs/audio_normalized/S100_normalized.wav,"12 800 ₸ / 4,5%"
+L3,94,L3_094,S071,decimal_percent,normalized,outputs/audio_normalized/S071_normalized.wav,"5,15"
+L3,95,L3_095,S086,integer_count,normalized,outputs/audio_normalized/S086_normalized.wav,3-тоқсан / 4-орын
+L3,96,L3_096,S120,mixed,baseline,outputs/audio_baseline/S120_baseline.wav,"12 500 / 96,5%"
+L3,97,L3_097,S068,decimal_percent,normalized,outputs/audio_normalized/S068_normalized.wav,94%
+L3,98,L3_098,S084,integer_count,normalized,outputs/audio_normalized/S084_normalized.wav,21 млн
+L3,99,L3_099,S079,integer_count,normalized,outputs/audio_normalized/S079_normalized.wav,165 400
+L3,100,L3_100,S039,price,baseline,outputs/audio_baseline/S039_baseline.wav,"310,5 млн теңге"
+L3,101,L3_101,S091,integer_count,normalized,outputs/audio_normalized/S091_normalized.wav,3 412
+L3,102,L3_102,S070,decimal_percent,normalized,outputs/audio_normalized/S070_normalized.wav,"98,5%"
+L3,103,L3_103,S057,decimal_percent,normalized,outputs/audio_normalized/S057_normalized.wav,"17,75%"
+L3,104,L3_104,S021,date,normalized,outputs/audio_normalized/S021_normalized.wav,1995-08-30
+L3,105,L3_105,S037,price,normalized,outputs/audio_normalized/S037_normalized.wav,31 750 ₸
+L3,106,L3_106,S048,price,baseline,outputs/audio_baseline/S048_baseline.wav,275 мың теңге
+L3,107,L3_107,S032,price,normalized,outputs/audio_normalized/S032_normalized.wav,46 228 ₸
+L3,108,L3_108,S009,date,normalized,outputs/audio_normalized/S009_normalized.wav,2025-09-01
+L3,109,L3_109,S045,price,normalized,outputs/audio_normalized/S045_normalized.wav,"6 480,90 ₸"
+L3,110,L3_110,S017,date,baseline,outputs/audio_baseline/S017_baseline.wav,2019-04-10
+L3,111,L3_111,S034,price,baseline,outputs/audio_baseline/S034_baseline.wav,24 600 теңге
+L3,112,L3_112,S065,decimal_percent,baseline,outputs/audio_baseline/S065_baseline.wav,"10,4%"
+L3,113,L3_113,S028,price,baseline,outputs/audio_baseline/S028_baseline.wav,"742,8 млрд теңге"
+L3,114,L3_114,S069,decimal_percent,baseline,outputs/audio_baseline/S069_baseline.wav,"15,9%"
+L3,115,L3_115,S010,date,normalized,outputs/audio_normalized/S010_normalized.wav,2024-10-25
+L3,116,L3_116,S013,date,baseline,outputs/audio_baseline/S013_baseline.wav,2022-2025
+L3,117,L3_117,S073,integer_count,baseline,outputs/audio_baseline/S073_baseline.wav,20 182 003
+L3,118,L3_118,S080,integer_count,baseline,outputs/audio_baseline/S080_baseline.wav,624 000
+L3,119,L3_119,S059,decimal_percent,baseline,outputs/audio_baseline/S059_baseline.wav,"54,1%"
+L3,120,L3_120,S002,date,normalized,outputs/audio_normalized/S002_normalized.wav,14.02.2025
+L4,1,L4_001,S081,integer_count,normalized,outputs/audio_normalized/S081_normalized.wav,14 250
+L4,2,L4_002,S106,mixed,normalized,outputs/audio_normalized/S106_normalized.wav,2025-10-05 / 280 мың
+L4,3,L4_003,S055,decimal_percent,normalized,outputs/audio_normalized/S055_normalized.wav,"102,4"
+L4,4,L4_004,S027,price,normalized,outputs/audio_normalized/S027_normalized.wav,429 368 ₸
+L4,5,L4_005,S024,date,normalized,outputs/audio_normalized/S024_normalized.wav,2025-11-28
+L4,6,L4_006,S062,decimal_percent,baseline,outputs/audio_baseline/S062_baseline.wav,"62,4%"
+L4,7,L4_007,S018,date,normalized,outputs/audio_normalized/S018_normalized.wav,31.05.2025
+L4,8,L4_008,S070,decimal_percent,baseline,outputs/audio_baseline/S070_baseline.wav,"98,5%"
+L4,9,L4_009,S084,integer_count,baseline,outputs/audio_baseline/S084_baseline.wav,21 млн
+L4,10,L4_010,S110,mixed,baseline,outputs/audio_baseline/S110_baseline.wav,"2024-05-19 / 28,45 теңге"
+L4,11,L4_011,S095,integer_count,baseline,outputs/audio_baseline/S095_baseline.wav,15 млн
+L4,12,L4_012,S100,mixed,normalized,outputs/audio_normalized/S100_normalized.wav,"12 800 ₸ / 4,5%"
+L4,13,L4_013,S061,decimal_percent,baseline,outputs/audio_baseline/S061_baseline.wav,"99,1%"
+L4,14,L4_014,S012,date,baseline,outputs/audio_baseline/S012_baseline.wav,2026-12-01
+L4,15,L4_015,S048,price,normalized,outputs/audio_normalized/S048_normalized.wav,275 мың теңге
+L4,16,L4_016,S104,mixed,baseline,outputs/audio_baseline/S104_baseline.wav,"34 500 / 104,2%"
+L4,17,L4_017,S082,integer_count,baseline,outputs/audio_baseline/S082_baseline.wav,6 290
+L4,18,L4_018,S057,decimal_percent,baseline,outputs/audio_baseline/S057_baseline.wav,"17,75%"
+L4,19,L4_019,S086,integer_count,baseline,outputs/audio_baseline/S086_baseline.wav,3-тоқсан / 4-орын
+L4,20,L4_020,S105,mixed,normalized,outputs/audio_normalized/S105_normalized.wav,15.11.2024 / 128 400 тг
+L4,21,L4_021,S007,date,baseline,outputs/audio_baseline/S007_baseline.wav,2026-07-06
+L4,22,L4_022,S079,integer_count,baseline,outputs/audio_baseline/S079_baseline.wav,165 400
+L4,23,L4_023,S064,decimal_percent,baseline,outputs/audio_baseline/S064_baseline.wav,"2,96"
+L4,24,L4_024,S117,mixed,baseline,outputs/audio_baseline/S117_baseline.wav,"2026-03-03 / 14,25%"
+L4,25,L4_025,S035,price,normalized,outputs/audio_normalized/S035_normalized.wav,"95,4 млрд ₸"
+L4,26,L4_026,S003,date,normalized,outputs/audio_normalized/S003_normalized.wav,2024-03-22
+L4,27,L4_027,S085,integer_count,normalized,outputs/audio_normalized/S085_normalized.wav,540 мың
+L4,28,L4_028,S063,decimal_percent,baseline,outputs/audio_baseline/S063_baseline.wav,"7,85%"
+L4,29,L4_029,S037,price,baseline,outputs/audio_baseline/S037_baseline.wav,31 750 ₸
+L4,30,L4_030,S008,date,normalized,outputs/audio_normalized/S008_normalized.wav,18.08.2024
+L4,31,L4_031,S032,price,baseline,outputs/audio_baseline/S032_baseline.wav,46 228 ₸
+L4,32,L4_032,S002,date,baseline,outputs/audio_baseline/S002_baseline.wav,14.02.2025
+L4,33,L4_033,S010,date,normalized,outputs/audio_normalized/S010_normalized.wav,2024-10-25
+L4,34,L4_034,S013,date,baseline,outputs/audio_baseline/S013_baseline.wav,2022-2025
+L4,35,L4_035,S120,mixed,baseline,outputs/audio_baseline/S120_baseline.wav,"12 500 / 96,5%"
+L4,36,L4_036,S060,decimal_percent,normalized,outputs/audio_normalized/S060_normalized.wav,"3,05"
+L4,37,L4_037,S096,integer_count,baseline,outputs/audio_baseline/S096_baseline.wav,250
+L4,38,L4_038,S092,integer_count,normalized,outputs/audio_normalized/S092_normalized.wav,42
+L4,39,L4_039,S022,date,normalized,outputs/audio_normalized/S022_normalized.wav,03.09.2025
+L4,40,L4_040,S046,price,normalized,outputs/audio_normalized/S046_normalized.wav,"64,7 млн ₸"
+L4,41,L4_041,S059,decimal_percent,normalized,outputs/audio_normalized/S059_normalized.wav,"54,1%"
+L4,42,L4_042,S089,integer_count,normalized,outputs/audio_normalized/S089_normalized.wav,1 090 450
+L4,43,L4_043,S080,integer_count,normalized,outputs/audio_normalized/S080_normalized.wav,624 000
+L4,44,L4_044,S011,date,baseline,outputs/audio_baseline/S011_baseline.wav,1993-11-15
+L4,45,L4_045,S031,price,normalized,outputs/audio_normalized/S031_normalized.wav,"18,6 трлн теңге"
+L4,46,L4_046,S090,integer_count,baseline,outputs/audio_baseline/S090_baseline.wav,185
+L4,47,L4_047,S058,decimal_percent,normalized,outputs/audio_normalized/S058_normalized.wav,"9,2%"
+L4,48,L4_048,S044,price,normalized,outputs/audio_normalized/S044_normalized.wav,132 800 теңге
+L4,49,L4_049,S093,integer_count,normalized,outputs/audio_normalized/S093_normalized.wav,9 650
+L4,50,L4_050,S029,price,baseline,outputs/audio_baseline/S029_baseline.wav,12 400 тг
+L4,51,L4_051,S030,price,normalized,outputs/audio_normalized/S030_normalized.wav,"520,75 ₸"
+L4,52,L4_052,S021,date,baseline,outputs/audio_baseline/S021_baseline.wav,1995-08-30
+L4,53,L4_053,S073,integer_count,baseline,outputs/audio_baseline/S073_baseline.wav,20 182 003
+L4,54,L4_054,S076,integer_count,baseline,outputs/audio_baseline/S076_baseline.wav,7 840
+L4,55,L4_055,S071,decimal_percent,normalized,outputs/audio_normalized/S071_normalized.wav,"5,15"
+L4,56,L4_056,S051,decimal_percent,baseline,outputs/audio_baseline/S051_baseline.wav,"0,7%"
+L4,57,L4_057,S028,price,baseline,outputs/audio_baseline/S028_baseline.wav,"742,8 млрд теңге"
+L4,58,L4_058,S103,mixed,baseline,outputs/audio_baseline/S103_baseline.wav,"2023-2025 / 140,6 млрд теңге"
+L4,59,L4_059,S019,date,normalized,outputs/audio_normalized/S019_normalized.wav,2020-06-20
+L4,60,L4_060,S020,date,normalized,outputs/audio_normalized/S020_normalized.wav,2024-07-11
+L4,61,L4_061,S114,mixed,baseline,outputs/audio_baseline/S114_baseline.wav,"2024-12-07 / 1 750,80 тг"
+L4,62,L4_062,S068,decimal_percent,normalized,outputs/audio_normalized/S068_normalized.wav,94%
+L4,63,L4_063,S119,mixed,normalized,outputs/audio_normalized/S119_normalized.wav,"680,50 ₸ / 2,1%"
+L4,64,L4_064,S072,decimal_percent,baseline,outputs/audio_baseline/S072_baseline.wav,6%
+L4,65,L4_065,S102,mixed,baseline,outputs/audio_baseline/S102_baseline.wav,"210,50 ₸ / 3,2%"
+L4,66,L4_066,S107,mixed,normalized,outputs/audio_normalized/S107_normalized.wav,"245 000 ₸ / 18,4%"
+L4,67,L4_067,S049,decimal_percent,normalized,outputs/audio_normalized/S049_normalized.wav,"8,6%"
+L4,68,L4_068,S054,decimal_percent,normalized,outputs/audio_normalized/S054_normalized.wav,"6,3%"
+L4,69,L4_069,S091,integer_count,baseline,outputs/audio_baseline/S091_baseline.wav,3 412
+L4,70,L4_070,S017,date,normalized,outputs/audio_normalized/S017_normalized.wav,2019-04-10
+L4,71,L4_071,S038,price,normalized,outputs/audio_normalized/S038_normalized.wav,8 920 тг
+L4,72,L4_072,S115,mixed,baseline,outputs/audio_baseline/S115_baseline.wav,"16,5 млн / 5,4%"
+L4,73,L4_073,S042,price,normalized,outputs/audio_normalized/S042_normalized.wav,"1,4 млрд теңге"
+L4,74,L4_074,S053,decimal_percent,normalized,outputs/audio_normalized/S053_normalized.wav,"13,25%"
+L4,75,L4_075,S040,price,baseline,outputs/audio_baseline/S040_baseline.wav,515 000 ₸
+L4,76,L4_076,S065,decimal_percent,normalized,outputs/audio_normalized/S065_normalized.wav,"10,4%"
+L4,77,L4_077,S039,price,baseline,outputs/audio_baseline/S039_baseline.wav,"310,5 млн теңге"
+L4,78,L4_078,S016,date,normalized,outputs/audio_normalized/S016_normalized.wav,27.03.2026
+L4,79,L4_079,S098,mixed,normalized,outputs/audio_normalized/S098_normalized.wav,"2024-03-15 / 9,1%"
+L4,80,L4_080,S111,mixed,normalized,outputs/audio_normalized/S111_normalized.wav,"820 / 11,3%"
+L4,81,L4_081,S009,date,baseline,outputs/audio_baseline/S009_baseline.wav,2025-09-01
+L4,82,L4_082,S088,integer_count,normalized,outputs/audio_normalized/S088_normalized.wav,800
+L4,83,L4_083,S047,price,baseline,outputs/audio_baseline/S047_baseline.wav,4 590 тг
+L4,84,L4_084,S026,price,baseline,outputs/audio_baseline/S026_baseline.wav,"465,50 теңге"
+L4,85,L4_085,S112,mixed,baseline,outputs/audio_baseline/S112_baseline.wav,"2025-11-30 / 12,8 трлн ₸"
+L4,86,L4_086,S067,decimal_percent,normalized,outputs/audio_normalized/S067_normalized.wav,"2,3%"
+L4,87,L4_087,S001,date,normalized,outputs/audio_normalized/S001_normalized.wav,2025-01-01
+L4,88,L4_088,S097,mixed,baseline,outputs/audio_baseline/S097_baseline.wav,2025-01-01 / 85 000 ₸
+L4,89,L4_089,S006,date,baseline,outputs/audio_baseline/S006_baseline.wav,2025-06-30
+L4,90,L4_090,S033,price,normalized,outputs/audio_normalized/S033_normalized.wav,"185,25 тг"
+L4,91,L4_091,S025,price,baseline,outputs/audio_baseline/S025_baseline.wav,2 850 ₸
+L4,92,L4_092,S074,integer_count,normalized,outputs/audio_normalized/S074_normalized.wav,2 249 500
+L4,93,L4_093,S050,decimal_percent,normalized,outputs/audio_normalized/S050_normalized.wav,"4,8%"
+L4,94,L4_094,S109,mixed,normalized,outputs/audio_normalized/S109_normalized.wav,"4 200 / 18,5 млн ₸"
+L4,95,L4_095,S116,mixed,normalized,outputs/audio_normalized/S116_normalized.wav,"950 / 42,3 млрд теңге"
+L4,96,L4_096,S078,integer_count,baseline,outputs/audio_baseline/S078_baseline.wav,320
+L4,97,L4_097,S101,mixed,baseline,outputs/audio_baseline/S101_baseline.wav,2026-04-20 / 1 500
+L4,98,L4_098,S041,price,normalized,outputs/audio_normalized/S041_normalized.wav,"205,50 ₸"
+L4,99,L4_099,S094,integer_count,baseline,outputs/audio_baseline/S094_baseline.wav,3 млрд
+L4,100,L4_100,S118,mixed,baseline,outputs/audio_baseline/S118_baseline.wav,5 600 / 320 000 ₸
+L4,101,L4_101,S056,decimal_percent,baseline,outputs/audio_baseline/S056_baseline.wav,"11,5%"
+L4,102,L4_102,S077,integer_count,normalized,outputs/audio_normalized/S077_normalized.wav,1 420 000
+L4,103,L4_103,S014,date,baseline,outputs/audio_baseline/S014_baseline.wav,12.01.2024
+L4,104,L4_104,S005,date,normalized,outputs/audio_normalized/S005_normalized.wav,2023-05-09
+L4,105,L4_105,S113,mixed,normalized,outputs/audio_normalized/S113_normalized.wav,18.09.2026 / 640 000
+L4,106,L4_106,S075,integer_count,normalized,outputs/audio_normalized/S075_normalized.wav,48 620
+L4,107,L4_107,S023,date,baseline,outputs/audio_baseline/S023_baseline.wav,2023-2026
+L4,108,L4_108,S034,price,normalized,outputs/audio_normalized/S034_normalized.wav,24 600 теңге
+L4,109,L4_109,S015,date,baseline,outputs/audio_baseline/S015_baseline.wav,2021-02-19
+L4,110,L4_110,S004,date,baseline,outputs/audio_baseline/S004_baseline.wav,05.04.2026
+L4,111,L4_111,S043,price,baseline,outputs/audio_baseline/S043_baseline.wav,3 940 тг
+L4,112,L4_112,S069,decimal_percent,baseline,outputs/audio_baseline/S069_baseline.wav,"15,9%"
+L4,113,L4_113,S108,mixed,normalized,outputs/audio_normalized/S108_normalized.wav,"2026-02-12 / 7,6%"
+L4,114,L4_114,S087,integer_count,normalized,outputs/audio_normalized/S087_normalized.wav,72 млн
+L4,115,L4_115,S052,decimal_percent,baseline,outputs/audio_baseline/S052_baseline.wav,"4,6%"
+L4,116,L4_116,S066,decimal_percent,baseline,outputs/audio_baseline/S066_baseline.wav,"1,08"
+L4,117,L4_117,S083,integer_count,normalized,outputs/audio_normalized/S083_normalized.wav,2 145 000
+L4,118,L4_118,S045,price,baseline,outputs/audio_baseline/S045_baseline.wav,"6 480,90 ₸"
+L4,119,L4_119,S036,price,baseline,outputs/audio_baseline/S036_baseline.wav,"190,40 теңге"
+L4,120,L4_120,S099,mixed,normalized,outputs/audio_normalized/S099_normalized.wav,"10.06.2025 / 3,2 млрд ₸"
+L5,1,L5_001,S052,decimal_percent,baseline,outputs/audio_baseline/S052_baseline.wav,"4,6%"
+L5,2,L5_002,S089,integer_count,baseline,outputs/audio_baseline/S089_baseline.wav,1 090 450
+L5,3,L5_003,S117,mixed,normalized,outputs/audio_normalized/S117_normalized.wav,"2026-03-03 / 14,25%"
+L5,4,L5_004,S047,price,baseline,outputs/audio_baseline/S047_baseline.wav,4 590 тг
+L5,5,L5_005,S094,integer_count,baseline,outputs/audio_baseline/S094_baseline.wav,3 млрд
+L5,6,L5_006,S042,price,baseline,outputs/audio_baseline/S042_baseline.wav,"1,4 млрд теңге"
+L5,7,L5_007,S004,date,normalized,outputs/audio_normalized/S004_normalized.wav,05.04.2026
+L5,8,L5_008,S084,integer_count,baseline,outputs/audio_baseline/S084_baseline.wav,21 млн
+L5,9,L5_009,S116,mixed,normalized,outputs/audio_normalized/S116_normalized.wav,"950 / 42,3 млрд теңге"
+L5,10,L5_010,S012,date,normalized,outputs/audio_normalized/S012_normalized.wav,2026-12-01
+L5,11,L5_011,S024,date,baseline,outputs/audio_baseline/S024_baseline.wav,2025-11-28
+L5,12,L5_012,S017,date,baseline,outputs/audio_baseline/S017_baseline.wav,2019-04-10
+L5,13,L5_013,S066,decimal_percent,normalized,outputs/audio_normalized/S066_normalized.wav,"1,08"
+L5,14,L5_014,S016,date,baseline,outputs/audio_baseline/S016_baseline.wav,27.03.2026
+L5,15,L5_015,S029,price,normalized,outputs/audio_normalized/S029_normalized.wav,12 400 тг
+L5,16,L5_016,S056,decimal_percent,normalized,outputs/audio_normalized/S056_normalized.wav,"11,5%"
+L5,17,L5_017,S007,date,normalized,outputs/audio_normalized/S007_normalized.wav,2026-07-06
+L5,18,L5_018,S091,integer_count,baseline,outputs/audio_baseline/S091_baseline.wav,3 412
+L5,19,L5_019,S013,date,normalized,outputs/audio_normalized/S013_normalized.wav,2022-2025
+L5,20,L5_020,S100,mixed,baseline,outputs/audio_baseline/S100_baseline.wav,"12 800 ₸ / 4,5%"
+L5,21,L5_021,S033,price,normalized,outputs/audio_normalized/S033_normalized.wav,"185,25 тг"
+L5,22,L5_022,S006,date,baseline,outputs/audio_baseline/S006_baseline.wav,2025-06-30
+L5,23,L5_023,S044,price,baseline,outputs/audio_baseline/S044_baseline.wav,132 800 теңге
+L5,24,L5_024,S005,date,baseline,outputs/audio_baseline/S005_baseline.wav,2023-05-09
+L5,25,L5_025,S014,date,normalized,outputs/audio_normalized/S014_normalized.wav,12.01.2024
+L5,26,L5_026,S104,mixed,normalized,outputs/audio_normalized/S104_normalized.wav,"34 500 / 104,2%"
+L5,27,L5_027,S064,decimal_percent,normalized,outputs/audio_normalized/S064_normalized.wav,"2,96"
+L5,28,L5_028,S062,decimal_percent,normalized,outputs/audio_normalized/S062_normalized.wav,"62,4%"
+L5,29,L5_029,S038,price,baseline,outputs/audio_baseline/S038_baseline.wav,8 920 тг
+L5,30,L5_030,S101,mixed,baseline,outputs/audio_baseline/S101_baseline.wav,2026-04-20 / 1 500
+L5,31,L5_031,S019,date,normalized,outputs/audio_normalized/S019_normalized.wav,2020-06-20
+L5,32,L5_032,S106,mixed,baseline,outputs/audio_baseline/S106_baseline.wav,2025-10-05 / 280 мың
+L5,33,L5_033,S040,price,normalized,outputs/audio_normalized/S040_normalized.wav,515 000 ₸
+L5,34,L5_034,S075,integer_count,baseline,outputs/audio_baseline/S075_baseline.wav,48 620
+L5,35,L5_035,S111,mixed,baseline,outputs/audio_baseline/S111_baseline.wav,"820 / 11,3%"
+L5,36,L5_036,S099,mixed,normalized,outputs/audio_normalized/S099_normalized.wav,"10.06.2025 / 3,2 млрд ₸"
+L5,37,L5_037,S026,price,normalized,outputs/audio_normalized/S026_normalized.wav,"465,50 теңге"
+L5,38,L5_038,S022,date,normalized,outputs/audio_normalized/S022_normalized.wav,03.09.2025
+L5,39,L5_039,S073,integer_count,normalized,outputs/audio_normalized/S073_normalized.wav,20 182 003
+L5,40,L5_040,S002,date,baseline,outputs/audio_baseline/S002_baseline.wav,14.02.2025
+L5,41,L5_041,S045,price,baseline,outputs/audio_baseline/S045_baseline.wav,"6 480,90 ₸"
+L5,42,L5_042,S076,integer_count,baseline,outputs/audio_baseline/S076_baseline.wav,7 840
+L5,43,L5_043,S109,mixed,baseline,outputs/audio_baseline/S109_baseline.wav,"4 200 / 18,5 млн ₸"
+L5,44,L5_044,S046,price,normalized,outputs/audio_normalized/S046_normalized.wav,"64,7 млн ₸"
+L5,45,L5_045,S098,mixed,baseline,outputs/audio_baseline/S098_baseline.wav,"2024-03-15 / 9,1%"
+L5,46,L5_046,S015,date,baseline,outputs/audio_baseline/S015_baseline.wav,2021-02-19
+L5,47,L5_047,S039,price,normalized,outputs/audio_normalized/S039_normalized.wav,"310,5 млн теңге"
+L5,48,L5_048,S051,decimal_percent,baseline,outputs/audio_baseline/S051_baseline.wav,"0,7%"
+L5,49,L5_049,S108,mixed,normalized,outputs/audio_normalized/S108_normalized.wav,"2026-02-12 / 7,6%"
+L5,50,L5_050,S048,price,normalized,outputs/audio_normalized/S048_normalized.wav,275 мың теңге
+L5,51,L5_051,S118,mixed,baseline,outputs/audio_baseline/S118_baseline.wav,5 600 / 320 000 ₸
+L5,52,L5_052,S095,integer_count,normalized,outputs/audio_normalized/S095_normalized.wav,15 млн
+L5,53,L5_053,S059,decimal_percent,normalized,outputs/audio_normalized/S059_normalized.wav,"54,1%"
+L5,54,L5_054,S102,mixed,normalized,outputs/audio_normalized/S102_normalized.wav,"210,50 ₸ / 3,2%"
+L5,55,L5_055,S115,mixed,normalized,outputs/audio_normalized/S115_normalized.wav,"16,5 млн / 5,4%"
+L5,56,L5_056,S023,date,normalized,outputs/audio_normalized/S023_normalized.wav,2023-2026
+L5,57,L5_057,S001,date,normalized,outputs/audio_normalized/S001_normalized.wav,2025-01-01
+L5,58,L5_058,S087,integer_count,baseline,outputs/audio_baseline/S087_baseline.wav,72 млн
+L5,59,L5_059,S025,price,baseline,outputs/audio_baseline/S025_baseline.wav,2 850 ₸
+L5,60,L5_060,S088,integer_count,normalized,outputs/audio_normalized/S088_normalized.wav,800
+L5,61,L5_061,S049,decimal_percent,normalized,outputs/audio_normalized/S049_normalized.wav,"8,6%"
+L5,62,L5_062,S090,integer_count,normalized,outputs/audio_normalized/S090_normalized.wav,185
+L5,63,L5_063,S107,mixed,baseline,outputs/audio_baseline/S107_baseline.wav,"245 000 ₸ / 18,4%"
+L5,64,L5_064,S003,date,normalized,outputs/audio_normalized/S003_normalized.wav,2024-03-22
+L5,65,L5_065,S078,integer_count,normalized,outputs/audio_normalized/S078_normalized.wav,320
+L5,66,L5_066,S069,decimal_percent,baseline,outputs/audio_baseline/S069_baseline.wav,"15,9%"
+L5,67,L5_067,S027,price,baseline,outputs/audio_baseline/S027_baseline.wav,429 368 ₸
+L5,68,L5_068,S008,date,baseline,outputs/audio_baseline/S008_baseline.wav,18.08.2024
+L5,69,L5_069,S074,integer_count,baseline,outputs/audio_baseline/S074_baseline.wav,2 249 500
+L5,70,L5_070,S119,mixed,normalized,outputs/audio_normalized/S119_normalized.wav,"680,50 ₸ / 2,1%"
+L5,71,L5_071,S083,integer_count,baseline,outputs/audio_baseline/S083_baseline.wav,2 145 000
+L5,72,L5_072,S085,integer_count,baseline,outputs/audio_baseline/S085_baseline.wav,540 мың
+L5,73,L5_073,S053,decimal_percent,baseline,outputs/audio_baseline/S053_baseline.wav,"13,25%"
+L5,74,L5_074,S054,decimal_percent,baseline,outputs/audio_baseline/S054_baseline.wav,"6,3%"
+L5,75,L5_075,S009,date,normalized,outputs/audio_normalized/S009_normalized.wav,2025-09-01
+L5,76,L5_076,S028,price,normalized,outputs/audio_normalized/S028_normalized.wav,"742,8 млрд теңге"
+L5,77,L5_077,S080,integer_count,normalized,outputs/audio_normalized/S080_normalized.wav,624 000
+L5,78,L5_078,S050,decimal_percent,normalized,outputs/audio_normalized/S050_normalized.wav,"4,8%"
+L5,79,L5_079,S030,price,baseline,outputs/audio_baseline/S030_baseline.wav,"520,75 ₸"
+L5,80,L5_080,S020,date,baseline,outputs/audio_baseline/S020_baseline.wav,2024-07-11
+L5,81,L5_081,S018,date,baseline,outputs/audio_baseline/S018_baseline.wav,31.05.2025
+L5,82,L5_082,S011,date,normalized,outputs/audio_normalized/S011_normalized.wav,1993-11-15
+L5,83,L5_083,S070,decimal_percent,normalized,outputs/audio_normalized/S070_normalized.wav,"98,5%"
+L5,84,L5_084,S114,mixed,normalized,outputs/audio_normalized/S114_normalized.wav,"2024-12-07 / 1 750,80 тг"
+L5,85,L5_085,S043,price,baseline,outputs/audio_baseline/S043_baseline.wav,3 940 тг
+L5,86,L5_086,S035,price,normalized,outputs/audio_normalized/S035_normalized.wav,"95,4 млрд ₸"
+L5,87,L5_087,S092,integer_count,baseline,outputs/audio_baseline/S092_baseline.wav,42
+L5,88,L5_088,S037,price,normalized,outputs/audio_normalized/S037_normalized.wav,31 750 ₸
+L5,89,L5_089,S010,date,baseline,outputs/audio_baseline/S010_baseline.wav,2024-10-25
+L5,90,L5_090,S112,mixed,baseline,outputs/audio_baseline/S112_baseline.wav,"2025-11-30 / 12,8 трлн ₸"
+L5,91,L5_091,S120,mixed,normalized,outputs/audio_normalized/S120_normalized.wav,"12 500 / 96,5%"
+L5,92,L5_092,S031,price,baseline,outputs/audio_baseline/S031_baseline.wav,"18,6 трлн теңге"
+L5,93,L5_093,S081,integer_count,normalized,outputs/audio_normalized/S081_normalized.wav,14 250
+L5,94,L5_094,S063,decimal_percent,baseline,outputs/audio_baseline/S063_baseline.wav,"7,85%"
+L5,95,L5_095,S067,decimal_percent,baseline,outputs/audio_baseline/S067_baseline.wav,"2,3%"
+L5,96,L5_096,S036,price,normalized,outputs/audio_normalized/S036_normalized.wav,"190,40 теңге"
+L5,97,L5_097,S082,integer_count,normalized,outputs/audio_normalized/S082_normalized.wav,6 290
+L5,98,L5_098,S032,price,normalized,outputs/audio_normalized/S032_normalized.wav,46 228 ₸
+L5,99,L5_099,S113,mixed,baseline,outputs/audio_baseline/S113_baseline.wav,18.09.2026 / 640 000
+L5,100,L5_100,S034,price,baseline,outputs/audio_baseline/S034_baseline.wav,24 600 теңге
+L5,101,L5_101,S110,mixed,normalized,outputs/audio_normalized/S110_normalized.wav,"2024-05-19 / 28,45 теңге"
+L5,102,L5_102,S061,decimal_percent,normalized,outputs/audio_normalized/S061_normalized.wav,"99,1%"
+L5,103,L5_103,S096,integer_count,normalized,outputs/audio_normalized/S096_normalized.wav,250
+L5,104,L5_104,S021,date,baseline,outputs/audio_baseline/S021_baseline.wav,1995-08-30
+L5,105,L5_105,S058,decimal_percent,baseline,outputs/audio_baseline/S058_baseline.wav,"9,2%"
+L5,106,L5_106,S071,decimal_percent,baseline,outputs/audio_baseline/S071_baseline.wav,"5,15"
+L5,107,L5_107,S055,decimal_percent,baseline,outputs/audio_baseline/S055_baseline.wav,"102,4"
+L5,108,L5_108,S065,decimal_percent,baseline,outputs/audio_baseline/S065_baseline.wav,"10,4%"
+L5,109,L5_109,S093,integer_count,baseline,outputs/audio_baseline/S093_baseline.wav,9 650
+L5,110,L5_110,S105,mixed,baseline,outputs/audio_baseline/S105_baseline.wav,15.11.2024 / 128 400 тг
+L5,111,L5_111,S079,integer_count,normalized,outputs/audio_normalized/S079_normalized.wav,165 400
+L5,112,L5_112,S057,decimal_percent,normalized,outputs/audio_normalized/S057_normalized.wav,"17,75%"
+L5,113,L5_113,S097,mixed,baseline,outputs/audio_baseline/S097_baseline.wav,2025-01-01 / 85 000 ₸
+L5,114,L5_114,S041,price,baseline,outputs/audio_baseline/S041_baseline.wav,"205,50 ₸"
+L5,115,L5_115,S077,integer_count,normalized,outputs/audio_normalized/S077_normalized.wav,1 420 000
+L5,116,L5_116,S072,decimal_percent,normalized,outputs/audio_normalized/S072_normalized.wav,6%
+L5,117,L5_117,S068,decimal_percent,normalized,outputs/audio_normalized/S068_normalized.wav,94%
+L5,118,L5_118,S086,integer_count,normalized,outputs/audio_normalized/S086_normalized.wav,3-тоқсан / 4-орын
+L5,119,L5_119,S060,decimal_percent,baseline,outputs/audio_baseline/S060_baseline.wav,"3,05"
+L5,120,L5_120,S103,mixed,normalized,outputs/audio_normalized/S103_normalized.wav,"2023-2025 / 140,6 млрд теңге"
